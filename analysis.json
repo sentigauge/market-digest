@@ -1,16 +1,112 @@
 {
-  "overall_tone": "neutral",
+  "overall_tone": "positive",
   "counts": {
-    "positive": 2,
-    "negative": 1,
-    "neutral": 12
+    "positive": 6,
+    "negative": 2,
+    "neutral": 6
   },
   "summary_lines": [
-    "2 of 15 headlines lean positive today.",
-    "1 of 15 headlines lean negative today.",
-    "12 of 15 headlines are neutral/mixed today."
+    "6 of 14 headlines lean positive today.",
+    "2 of 14 headlines lean negative today.",
+    "6 of 14 headlines are neutral/mixed today."
   ],
   "headlines": [
+    {
+      "title": "71% stock in Irai dam, but Uike cautions on drought",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/71-stock-in-irai-dam-but-uike-cautions-on-drought/articleshow/136254176.cms",
+      "publishedAt": "2026-11-28T18:33:09Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Zillow says mortgage rates will stay above 7% until at least mid-2027",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/housing-market-outlook-zillow-30-year-fixed-mortgage-rates-7-percent-mid-2027/",
+      "publishedAt": "2026-11-28T16:27:15Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Another shock: Wall St is in meltdown but the NZ economy can ride this one out \u2013 Liam Dann",
+      "source": "New Zealand Herald",
+      "url": "https://www.nzherald.co.nz/business/another-shock-wall-st-is-in-meltdown-but-the-nz-economy-can-ride-this-one-out-liam-dann/premium/5JYCTEMITZCCBMHIU6YNZHU7XI/",
+      "publishedAt": "2026-11-28T16:00:00Z",
+      "sentiment": "negative",
+      "score": -0.202
+    },
+    {
+      "title": "B3 and Six Banks Build a Brazil Stablecoin Where Reais Hold Under 1% of Trades",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/blockchain-news/brazil-stablecoin-open-brl-b3-six-banks/",
+      "publishedAt": "2026-11-28T14:42:58Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks",
+      "source": "Jakartaglobe.id",
+      "url": "https://jakartaglobe.id/business/jci-rallies-373-as-msci-reform-hopes-lift-indonesia-stocks",
+      "publishedAt": "2026-11-28T14:02:40Z",
+      "sentiment": "positive",
+      "score": 0.421
+    },
+    {
+      "title": "The Iran war has companies stockpiling like the Pentagon, and just-in-time is losing its grip",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/iran-war-companies-stockpile-just-in-case-inventory/",
+      "publishedAt": "2026-11-28T11:47:00Z",
+      "sentiment": "negative",
+      "score": -0.612
+    },
+    {
+      "title": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
+      "source": "Realinvestmentadvice.com",
+      "url": "https://realinvestmentadvice.com/resources/blog/ai-bubble-burst-is-the-headline-but-not-in-the-fundamentals/",
+      "publishedAt": "2026-11-28T09:23:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Trump has outsized influence in stock markets, but investors grow wary",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/business/armstrong-trump-markets-nvidia-9.7439269",
+      "publishedAt": "2026-11-28T09:00:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Can surging corporate profits save the stock market? They just hit 13.4% of GDP\u2014a spike Milton Friedman warned can never last",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/corporate-profits-gdp-wall-street-bad-bet/",
+      "publishedAt": "2026-11-28T09:00:00Z",
+      "sentiment": "positive",
+      "score": 0.612
+    },
+    {
+      "title": "Tata Sons files caveats in Bombay HC, SC ahead of possible Tata trusts' appeal over board meeting: All about the row",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html",
+      "publishedAt": "2026-11-28T06:24:08Z",
+      "sentiment": "positive",
+      "score": 0.477
+    },
+    {
+      "title": "Dollar set for weekly gain as risk appetite returns",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
+      "publishedAt": "2026-11-28T03:51:52Z",
+      "sentiment": "positive",
+      "score": 0.318
+    },
+    {
+      "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
+      "publishedAt": "2026-11-27T20:53:19Z",
+      "sentiment": "positive",
+      "score": 0.637
+    },
     {
       "title": "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
       "source": "Arkansas Online",
@@ -26,111 +122,7 @@
       "publishedAt": "2026-11-27T17:22:10Z",
       "sentiment": "positive",
       "score": 0.421
-    },
-    {
-      "title": "SC cites regulatory reforms, declines to order creation of unified portal for unclaimed financial assets",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/sc-cites-regulatory-reforms-declines-to-order-creation-of-unified-portal-for-unclaimed-financial-assets/article71751908.ece",
-      "publishedAt": "2026-11-27T16:33:58Z",
-      "sentiment": "positive",
-      "score": 0.66
-    },
-    {
-      "title": "Before sunrise at Macy\u2019s, a familiar Black Friday ritual returns despite weeks of online deals",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/US/wireStory/sunrise-macys-familiar-black-friday-ritual-returns-despite-138476606",
-      "publishedAt": "2026-11-27T16:17:56Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "US stocks rise as investors snap up beaten-down AI stocks",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-rises-as-investors-snap-up-beaten-down-ai-stocks/articleshow/136227129.cms",
-      "publishedAt": "2026-11-27T15:39:33Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Stocks rise as traders try to close out a wild Thanksgiving week on a high note",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/stock-market-news-thanksgiving-ai-spending-tech-rates-regulation-2026-11",
-      "publishedAt": "2026-11-27T15:30:07Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "AI boom or bust? 10 under-the-radar stock picks and investing ideas for either scenario",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/27/how-to-invest-in-2027-ai-boom-bubble-bust-best-etfs-to-protect-your-portfolio/",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "5 trends that will define 2027\u2014and how to invest in them",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Black Friday isn\u2019t just about gifts anymore \u2014 many shoppers are stocking up on everyday essentials",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/27/lifestyle/traditional-black-friday-is-back-shoppers-gather-before-sunrise/",
-      "publishedAt": "2026-11-27T14:40:47Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Is The Stock Market Open Today On Black Friday? Wall Street Trades Until 1 PM As Futures Surge On Tech Rebound",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/wall-street-black-friday-shortened-trading-session-1879474",
-      "publishedAt": "2026-11-27T14:22:43Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Why I Bought It: The Hamilton Khaki Field Mechanical 36mm",
-      "source": "Fratellowatches.com",
-      "url": "https://www.fratellowatches.com/why-i-bought-it-the-hamilton-khaki-field-mechanical-36mm/",
-      "publishedAt": "2026-11-27T14:00:25Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Svatantra Microfin gets SEBI nod to proceed with \u20b93,000 crore IPO",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-gets-sebi-nod-to-proceed-with-3000-crore-ipo/article71750593.ece",
-      "publishedAt": "2026-11-27T13:43:37Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Ananya Birla-led Svatantra Microfin gets Sebi nod for Rs 3,000-crore IPO",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/ipos/fpos/ananya-birla-led-svatantra-microfin-gets-sebi-nod-for-rs-3000-crore-ipo/articleshow/136224064.cms",
-      "publishedAt": "2026-11-27T13:22:55Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Sensex sheds 989 points as crude, rupee end four-week Nifty rally",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-sheds-989-points-as-crude-rupee-end-four-week-nifty-rally/article71750532.ece",
-      "publishedAt": "2026-11-27T12:53:45Z",
-      "sentiment": "negative",
-      "score": -0.25
-    },
-    {
-      "title": "odoo-addon-stock-reserve 19.0.1.0.0.2",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/odoo-addon-stock-reserve/19.0.1.0.0.2/",
-      "publishedAt": "2026-11-27T12:31:22Z",
-      "sentiment": "neutral",
-      "score": 0.0
     }
   ],
-  "fetched_at": "2026-11-28T19:15:17.265898"
+  "fetched_at": "2026-11-29T19:40:14.796563"
 }

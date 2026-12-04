@@ -1,136 +1,136 @@
 {
-  "overall_tone": "neutral",
+  "overall_tone": "positive",
   "counts": {
-    "positive": 3,
-    "negative": 5,
-    "neutral": 7
+    "positive": 6,
+    "negative": 4,
+    "neutral": 5
   },
   "summary_lines": [
-    "3 of 15 headlines lean positive today.",
-    "5 of 15 headlines lean negative today.",
-    "7 of 15 headlines are neutral/mixed today."
+    "6 of 15 headlines lean positive today.",
+    "4 of 15 headlines lean negative today.",
+    "5 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "US Stock Market Live Updates: Nasdaq futures fall as AI rebound loses steam; oil prices rise",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
-      "publishedAt": "2026-12-02T13:31:48Z",
-      "sentiment": "negative",
-      "score": -0.318
-    },
-    {
-      "title": "Upcoming RBI MPC meeting: How a 25\u201350 bps repo rate hike could impact your home loan EMIs and fixed deposit returns",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/upcoming-rbi-mpc-meeting-how-a-25-50-bps-repo-rate-hike-could-impact-your-home-loan-emis-and-fixed-deposit-returns-11796215026863.html",
-      "publishedAt": "2026-12-02T12:45:59Z",
+      "title": "Bengaluru North City Corporation gets Sebi nod for municipal bond issue to raise Rs 200 crore, funds to be used for elevated corridors",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-north-city-corporation-gets-sebi-nod-for-municipal-bond-issue-to-raise-rs-200-crore-funds-to-be-used-for-elevated-corridors/articleshow/136431387.cms",
+      "publishedAt": "2026-12-03T18:03:30Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Trump\u2019s Businesses Are Tanking Just As Hard as His Presidency",
-      "source": "Thenation.com",
-      "url": "https://www.thenation.com/article/politics/trump-crypto-failure/",
-      "publishedAt": "2026-12-02T11:00:00Z",
-      "sentiment": "negative",
-      "score": -0.103
+      "title": "Warren Buffett\u2019s Best Advice: Don\u2019t Try to Be Warren Buffett",
+      "source": "Slate Magazine",
+      "url": "https://slate.com/business/2026/12/warren-buffett-death-money-advice.html",
+      "publishedAt": "2026-12-03T17:26:43Z",
+      "sentiment": "positive",
+      "score": 0.637
     },
     {
-      "title": "World stocks are mixed after a tech-led rebound on Wall Street",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/US/wireStory/world-stocks-mixed-after-tech-led-rebound-wall-138589169",
-      "publishedAt": "2026-12-02T09:30:14Z",
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
+      "publishedAt": "2026-12-03T16:54:43Z",
+      "sentiment": "positive",
+      "score": 0.153
+    },
+    {
+      "title": "RBI revises norms for small finance banks seeking universal bank status",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-revises-norms-for-small-finance-banks-seeking-universal-bank-status/article71774107.ece",
+      "publishedAt": "2026-12-03T16:20:59Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Herd on the Terrace: Regen Strategic\u2019s exciting move into vehicle inspections sadly just a data error",
-      "source": "The West Australian",
-      "url": "https://thewest.com.au/business/herd-on-the-terrace/herd-on-the-terrace-regen-strategics-exciting-move-into-vehicle-inspections-sadly-just-a-data-error-c-23243717",
-      "publishedAt": "2026-12-02T09:03:46Z",
-      "sentiment": "negative",
-      "score": -0.318
+      "title": "Tata Sons sets up team for IPO while listing dispute with Tata Trusts continues: Report",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-sets-up-team-for-ipo-while-listing-battle-with-tata-trusts-continues-report/articleshow/136426549.cms",
+      "publishedAt": "2026-12-03T16:18:11Z",
+      "sentiment": "positive",
+      "score": 0.103
     },
     {
-      "title": "RBI Deputy Governor calls for broader bond market liquidity",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
-      "publishedAt": "2026-12-02T08:57:33Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Did you know India's first cheques date back to 1770? How has cheque system evolved over centuries? RBI report reveals",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/did-you-know-indias-first-cheques-date-back-to-1770-how-has-cheque-system-evolved-over-centuries-rbi-report-reveals-11796198282251.html",
-      "publishedAt": "2026-12-02T08:53:18Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "State government bonds remain relatively illiquid, says RBI's Rohit Jain",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/news/rbi-rohit-jain-state-government-securities-liquidity-debt-markets-126120200473_1.html",
-      "publishedAt": "2026-12-02T07:55:09Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Indonesia rupiah hits record low as energy costs spike",
-      "source": "The Straits Times",
-      "url": "https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike",
-      "publishedAt": "2026-12-02T07:27:47Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Sensex crashes 1,000 points: Why is the stock market falling today?",
-      "source": "India Today",
-      "url": "https://www.indiatoday.in/business/story/sensex-crash-1000-points-nifty-fall-it-banking-stocks-slide-ahead-of-rbi-mpc-policy-3051791-2026-12-02",
-      "publishedAt": "2026-12-02T06:35:35Z",
+      "title": "Why Is Galaxy Digital Stock Falling on Thursday?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/824ea6a401da9f0e",
+      "publishedAt": "2026-12-03T16:13:58Z",
       "sentiment": "negative",
       "score": -0.153
     },
     {
-      "title": "Stocks in China consolidate as investors assess Beijing\u2019s pledge to support the market",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/china-stocks-consolidate-as-investors-assess-beijing-s-pledge-to-support-market",
-      "publishedAt": "2026-12-02T05:43:52Z",
-      "sentiment": "positive",
-      "score": 0.402
-    },
-    {
-      "title": "HDFC Bank shares fall 2%, trade near day\u2019s low; CFO change, RBI policy in focus",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/hdfc-bank-shares-fall-2-trade-near-days-low-cfo-change-rbi-policy-in-focus/article71767929.ece",
-      "publishedAt": "2026-12-02T05:32:05Z",
-      "sentiment": "neutral",
-      "score": 0.026
-    },
-    {
-      "title": "Analysis:For King Dollar, big tech is friend, and foe",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/analysisfor-king-dollar-big-tech-friend-and-foe-6598466",
-      "publishedAt": "2026-12-02T05:03:16Z",
-      "sentiment": "positive",
-      "score": 0.077
-    },
-    {
-      "title": "Stock market crash today: BSE Sensex tanks 1,000 points, Nifty50 below 25,700; top reasons for fall",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-crash-today-why-bse-sensex-nifty-are-down-on-december-02-2026-top-reasons-us-fed-rate-crude-oil-prices/articleshow/136358309.cms",
-      "publishedAt": "2026-12-02T04:53:41Z",
+      "title": "Amazon Stock Falls Despite Wall Street Cheering Trainium Chips and Ergo AI Model After re:Invent Push",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-chips-ergo-model-1879744",
+      "publishedAt": "2026-12-03T15:33:33Z",
       "sentiment": "negative",
-      "score": -0.226
+      "score": -0.251
     },
     {
-      "title": "Warren Buffett\u2019s Oracle calls, big wins and rare flops that built his legacy",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy",
-      "publishedAt": "2026-12-02T04:31:59Z",
+      "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/microsoft-shares-fall-ai-encryption-outage-costs-1879748",
+      "publishedAt": "2026-12-03T15:32:51Z",
+      "sentiment": "negative",
+      "score": -0.637
+    },
+    {
+      "title": "Apple Stock Falls as AI Encryption Scare Rattles Wall Street and OpenAI Legal Fight Weighs on Big Tech",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/apple-shares-fall-ai-encryption-fears-1879750",
+      "publishedAt": "2026-12-03T15:31:58Z",
+      "sentiment": "negative",
+      "score": -0.649
+    },
+    {
+      "title": "Warren Buffett mourned as far more than a great investor",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+      "publishedAt": "2026-12-03T14:58:49Z",
       "sentiment": "positive",
-      "score": 0.318
+      "score": 0.47
+    },
+    {
+      "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/a10e1f33c13ce86b",
+      "publishedAt": "2026-12-03T14:39:45Z",
+      "sentiment": "positive",
+      "score": 0.67
+    },
+    {
+      "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
+      "publishedAt": "2026-12-03T14:00:05Z",
+      "sentiment": "positive",
+      "score": 0.44
+    },
+    {
+      "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
+      "publishedAt": "2026-12-03T13:51:42Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Why a high-yield savings account makes sense for 2027",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/why-high-yield-savings-account-makes-sense-for-2027/",
+      "publishedAt": "2026-12-03T13:23:30Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Why Is Coinbase Stock Tumbling Today?",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/8595b5934059246d",
+      "publishedAt": "2026-12-03T12:42:11Z",
+      "sentiment": "neutral",
+      "score": 0.0
     }
   ],
-  "fetched_at": "2026-12-03T14:02:47.388648"
+  "fetched_at": "2026-12-04T20:01:25.502039"
 }

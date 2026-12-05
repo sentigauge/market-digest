@@ -2,135 +2,135 @@
   "overall_tone": "positive",
   "counts": {
     "positive": 6,
-    "negative": 4,
-    "neutral": 5
+    "negative": 5,
+    "neutral": 4
   },
   "summary_lines": [
     "6 of 15 headlines lean positive today.",
-    "4 of 15 headlines lean negative today.",
-    "5 of 15 headlines are neutral/mixed today."
+    "5 of 15 headlines lean negative today.",
+    "4 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Bengaluru North City Corporation gets Sebi nod for municipal bond issue to raise Rs 200 crore, funds to be used for elevated corridors",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-north-city-corporation-gets-sebi-nod-for-municipal-bond-issue-to-raise-rs-200-crore-funds-to-be-used-for-elevated-corridors/articleshow/136431387.cms",
-      "publishedAt": "2026-12-03T18:03:30Z",
+      "title": "2027 Contemporary Baseball Era Committee Candidate: Ted Turner",
+      "source": "Fangraphs.com",
+      "url": "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-ted-turner/",
+      "publishedAt": "2026-12-04T19:30:41Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Warren Buffett\u2019s Best Advice: Don\u2019t Try to Be Warren Buffett",
-      "source": "Slate Magazine",
-      "url": "https://slate.com/business/2026/12/warren-buffett-death-money-advice.html",
-      "publishedAt": "2026-12-03T17:26:43Z",
+      "title": "HC junks bidders\u2019 challenge to NBCC re-auction of 49 flats",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/hc-junks-bidders-challenge-to-nbcc-re-auction-of-49-flats/articleshow/136462030.cms",
+      "publishedAt": "2026-12-04T17:37:11Z",
       "sentiment": "positive",
-      "score": 0.637
+      "score": 0.077
     },
     {
-      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
-      "publishedAt": "2026-12-03T16:54:43Z",
-      "sentiment": "positive",
-      "score": 0.153
-    },
-    {
-      "title": "RBI revises norms for small finance banks seeking universal bank status",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-revises-norms-for-small-finance-banks-seeking-universal-bank-status/article71774107.ece",
-      "publishedAt": "2026-12-03T16:20:59Z",
+      "title": "AMD Stock Tumbles Nearly 8% as Report on OpenAI Revenue Shortfall Hits Chipmaker Tied to Major AI Deal",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/amd-shares-fall-openai-revenue-target-1879811",
+      "publishedAt": "2026-12-04T17:15:29Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Tata Sons sets up team for IPO while listing dispute with Tata Trusts continues: Report",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-sets-up-team-for-ipo-while-listing-battle-with-tata-trusts-continues-report/articleshow/136426549.cms",
-      "publishedAt": "2026-12-03T16:18:11Z",
+      "title": "Intel Stock Falls More Than 5% as Chip Sell-Off Erases Thursday Gains Despite Report of Tesla Chip Talks",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/intel-shares-fall-tesla-ai-chip-talks-1879815",
+      "publishedAt": "2026-12-04T17:14:55Z",
+      "sentiment": "positive",
+      "score": 0.34
+    },
+    {
+      "title": "Microsoft Shares Slide 3% as Report OpenAI Is Missing Revenue Targets Revives Doubts Over Big AI Spending",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817",
+      "publishedAt": "2026-12-04T17:14:01Z",
       "sentiment": "positive",
       "score": 0.103
     },
     {
-      "title": "Why Is Galaxy Digital Stock Falling on Thursday?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/824ea6a401da9f0e",
-      "publishedAt": "2026-12-03T16:13:58Z",
-      "sentiment": "negative",
-      "score": -0.153
+      "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-mixed-as-nvidia-sinks-nearly-8-ai-stocks-face-fresh-selling-pressure/articleshow/136460649.cms",
+      "publishedAt": "2026-12-04T17:12:42Z",
+      "sentiment": "neutral",
+      "score": 0.026
     },
     {
-      "title": "Amazon Stock Falls Despite Wall Street Cheering Trainium Chips and Ergo AI Model After re:Invent Push",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-chips-ergo-model-1879744",
-      "publishedAt": "2026-12-03T15:33:33Z",
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
+      "publishedAt": "2026-12-04T17:02:57Z",
       "sentiment": "negative",
-      "score": -0.251
+      "score": -0.718
     },
     {
-      "title": "Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/microsoft-shares-fall-ai-encryption-outage-costs-1879748",
-      "publishedAt": "2026-12-03T15:32:51Z",
-      "sentiment": "negative",
-      "score": -0.637
+      "title": "Nvidia shares plummet and US markets slide on ongoing AI concerns",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+      "publishedAt": "2026-12-04T17:01:21Z",
+      "sentiment": "positive",
+      "score": 0.296
     },
     {
-      "title": "Apple Stock Falls as AI Encryption Scare Rattles Wall Street and OpenAI Legal Fight Weighs on Big Tech",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/apple-shares-fall-ai-encryption-fears-1879750",
-      "publishedAt": "2026-12-03T15:31:58Z",
+      "title": "Nvidia And Other AI Stocks Drag Down Wall Street, Even As Most U.S. Stocks Rise",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64",
+      "publishedAt": "2026-12-04T15:33:24Z",
       "sentiment": "negative",
-      "score": -0.649
+      "score": -0.226
     },
     {
-      "title": "Warren Buffett mourned as far more than a great investor",
+      "title": "Latest Jobs Report Delivers Five-Alarm Warning About Trump\u2019s Economy",
+      "source": "The New Republic",
+      "url": "https://newrepublic.com/post/218619/november-jobs-report-five-alarm-warning-trump-economy",
+      "publishedAt": "2026-12-04T15:30:32Z",
+      "sentiment": "negative",
+      "score": -0.34
+    },
+    {
+      "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe/article71778156.ece",
+      "publishedAt": "2026-12-04T15:28:12Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
-      "publishedAt": "2026-12-03T14:58:49Z",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "publishedAt": "2026-12-04T15:19:13Z",
+      "sentiment": "negative",
+      "score": -0.421
+    },
+    {
+      "title": "SEBI plans AI sandbox, shared AI model to prepare securities market for emerging risks",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-plans-ai-sandbox-shared-ai-model-to-prepare-securities-market-for-emerging-risks/article71777166.ece",
+      "publishedAt": "2026-12-04T14:58:59Z",
       "sentiment": "positive",
-      "score": 0.47
+      "score": 0.361
     },
     {
-      "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/a10e1f33c13ce86b",
-      "publishedAt": "2026-12-03T14:39:45Z",
+      "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+      "source": "Boston Herald",
+      "url": "https://www.bostonherald.com/2026/12/04/nvidia-ai-stocks-wall-street/",
+      "publishedAt": "2026-12-04T14:46:41Z",
+      "sentiment": "negative",
+      "score": -0.226
+    },
+    {
+      "title": "Sabarimala to admit 90,000 pilgrims daily after HC nod for 10,000 extra slots",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/sabarimala-to-admit-90000-pilgrims-daily-after-hc-nod-for-10000-extra-slots/articleshow/136457631.cms",
+      "publishedAt": "2026-12-04T14:34:08Z",
       "sentiment": "positive",
-      "score": 0.67
-    },
-    {
-      "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
-      "publishedAt": "2026-12-03T14:00:05Z",
-      "sentiment": "positive",
-      "score": 0.44
-    },
-    {
-      "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
-      "publishedAt": "2026-12-03T13:51:42Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Why a high-yield savings account makes sense for 2027",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/why-high-yield-savings-account-makes-sense-for-2027/",
-      "publishedAt": "2026-12-03T13:23:30Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Why Is Coinbase Stock Tumbling Today?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8595b5934059246d",
-      "publishedAt": "2026-12-03T12:42:11Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "score": 0.202
     }
   ],
-  "fetched_at": "2026-12-04T20:01:25.502039"
+  "fetched_at": "2026-12-05T19:38:58.144323"
 }

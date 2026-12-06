@@ -1,136 +1,136 @@
 {
   "overall_tone": "positive",
   "counts": {
-    "positive": 6,
+    "positive": 7,
     "negative": 5,
-    "neutral": 4
+    "neutral": 3
   },
   "summary_lines": [
-    "6 of 15 headlines lean positive today.",
+    "7 of 15 headlines lean positive today.",
     "5 of 15 headlines lean negative today.",
-    "4 of 15 headlines are neutral/mixed today."
+    "3 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "2027 Contemporary Baseball Era Committee Candidate: Ted Turner",
-      "source": "Fangraphs.com",
-      "url": "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-ted-turner/",
-      "publishedAt": "2026-12-04T19:30:41Z",
+      "title": "289-Powered, Custom-Bodied Ford Roadster Project at No Reserve",
+      "source": "Bringatrailer.com",
+      "url": "https://bringatrailer.com/listing/custom-bodied-ford-roadster/",
+      "publishedAt": "2026-12-05T18:50:19Z",
+      "sentiment": "negative",
+      "score": -0.296
+    },
+    {
+      "title": "Reserve Bank concerns about private credit impacts",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+      "publishedAt": "2026-12-05T18:00:00Z",
+      "sentiment": "positive",
+      "score": 0.382
+    },
+    {
+      "title": "\u200bFDA seizes 975 kg dairy products worth Rs 5.41 lakh in Nanded, suspends licences of 2 units",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/aurangabad/fda-seizes-975-kg-dairy-products-worth-rs-5-41-lakh-in-nanded-suspends-licences-of-2-units/articleshow/136486574.cms",
+      "publishedAt": "2026-12-05T17:31:55Z",
+      "sentiment": "positive",
+      "score": 0.226
+    },
+    {
+      "title": "White House: We Have 'Tight' Job Market, Jobs Coming 'From Somewhere Else', Not Unemployed",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/clips/2026/12/05/white-house-we-have-tight-job-market-jobs-coming-from-somewhere-else-not-unemployed/",
+      "publishedAt": "2026-12-05T16:31:58Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "HC junks bidders\u2019 challenge to NBCC re-auction of 49 flats",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/hc-junks-bidders-challenge-to-nbcc-re-auction-of-49-flats/articleshow/136462030.cms",
-      "publishedAt": "2026-12-04T17:37:11Z",
-      "sentiment": "positive",
-      "score": 0.077
-    },
-    {
-      "title": "AMD Stock Tumbles Nearly 8% as Report on OpenAI Revenue Shortfall Hits Chipmaker Tied to Major AI Deal",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/amd-shares-fall-openai-revenue-target-1879811",
-      "publishedAt": "2026-12-04T17:15:29Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Intel Stock Falls More Than 5% as Chip Sell-Off Erases Thursday Gains Despite Report of Tesla Chip Talks",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/intel-shares-fall-tesla-ai-chip-talks-1879815",
-      "publishedAt": "2026-12-04T17:14:55Z",
-      "sentiment": "positive",
-      "score": 0.34
-    },
-    {
-      "title": "Microsoft Shares Slide 3% as Report OpenAI Is Missing Revenue Targets Revives Doubts Over Big AI Spending",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817",
-      "publishedAt": "2026-12-04T17:14:01Z",
-      "sentiment": "positive",
-      "score": 0.103
-    },
-    {
-      "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-mixed-as-nvidia-sinks-nearly-8-ai-stocks-face-fresh-selling-pressure/articleshow/136460649.cms",
-      "publishedAt": "2026-12-04T17:12:42Z",
-      "sentiment": "neutral",
-      "score": 0.026
-    },
-    {
-      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
-      "publishedAt": "2026-12-04T17:02:57Z",
-      "sentiment": "negative",
-      "score": -0.718
-    },
-    {
-      "title": "Nvidia shares plummet and US markets slide on ongoing AI concerns",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-      "publishedAt": "2026-12-04T17:01:21Z",
-      "sentiment": "positive",
-      "score": 0.296
-    },
-    {
-      "title": "Nvidia And Other AI Stocks Drag Down Wall Street, Even As Most U.S. Stocks Rise",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64",
-      "publishedAt": "2026-12-04T15:33:24Z",
-      "sentiment": "negative",
-      "score": -0.226
-    },
-    {
-      "title": "Latest Jobs Report Delivers Five-Alarm Warning About Trump\u2019s Economy",
-      "source": "The New Republic",
-      "url": "https://newrepublic.com/post/218619/november-jobs-report-five-alarm-warning-trump-economy",
-      "publishedAt": "2026-12-04T15:30:32Z",
+      "title": "In the wreckage of Crypto, a warning for Wall Street\u2019s tech boom",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+      "publishedAt": "2026-12-05T16:28:35Z",
       "sentiment": "negative",
       "score": -0.34
     },
     {
-      "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
+      "title": "Municipal bonds: Attractive yields, limited access",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/companies/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe/article71778156.ece",
-      "publishedAt": "2026-12-04T15:28:12Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/municipal-bonds-attractive-yields-limited-access/article71773954.ece",
+      "publishedAt": "2026-12-05T16:20:19Z",
+      "sentiment": "positive",
+      "score": 0.25
     },
     {
-      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-      "publishedAt": "2026-12-04T15:19:13Z",
+      "title": "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-weekly-recap-sensex-nifty-post-modest-gains-as-profit-booking-caps-rally/articleshow/136482961.cms",
+      "publishedAt": "2026-12-05T14:19:46Z",
+      "sentiment": "positive",
+      "score": 0.625
+    },
+    {
+      "title": "The Ironies of Stimulus, Recession and the Conflagration to Come",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/the-ironies-of-stimulus-recession-and-the-conflagration-to-come/",
+      "publishedAt": "2026-12-05T14:00:00Z",
       "sentiment": "negative",
       "score": -0.421
     },
     {
-      "title": "SEBI plans AI sandbox, shared AI model to prepare securities market for emerging risks",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-plans-ai-sandbox-shared-ai-model-to-prepare-securities-market-for-emerging-risks/article71777166.ece",
-      "publishedAt": "2026-12-04T14:58:59Z",
+      "title": "Boomers' last gasp at hoarding wealth to their dying breath gives rise to luxury senior communities where they live like kings and queens",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16339251/boomers-luxury-senior-communities-wealth.html",
+      "publishedAt": "2026-12-05T13:58:14Z",
       "sentiment": "positive",
-      "score": 0.361
+      "score": 0.691
     },
     {
-      "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
-      "source": "Boston Herald",
-      "url": "https://www.bostonherald.com/2026/12/04/nvidia-ai-stocks-wall-street/",
-      "publishedAt": "2026-12-04T14:46:41Z",
+      "title": "Heavy rain, lightning, flooding on tap for Commanders-Titans game on Sunday - Daily Slop",
+      "source": "Hogs Haven",
+      "url": "https://www.hogshaven.com/washington-commanders-news/459907/severe-weather-likely-to-hit-sunday-commanders-titan-game-in-nashville",
+      "publishedAt": "2026-12-05T12:30:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Morgan Stanley senior economist: are millennials wealthier than you think?",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/05/millennials-wealth-gen-x-k-shaped-economy-morgan-stanley-sarah-wolfe/",
+      "publishedAt": "2026-12-05T12:30:00Z",
+      "sentiment": "positive",
+      "score": 0.494
+    },
+    {
+      "title": "Book review Smil \u201cHow the world really works\u201d",
+      "source": "Energyskeptic.com",
+      "url": "https://energyskeptic.com/2026/book-review-smil-how-the-world-really-works/",
+      "publishedAt": "2026-12-05T11:45:07Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Why the ultrawealthy borrow money they don\u2019t need: inside \u2018buy, borrow, die,\u2019 the tax strategy that outlasted California\u2019s billionaire tax fight",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/05/why-the-ultrawealthy-borrow-money-they-dont-need-inside-buy-borrow-die/",
+      "publishedAt": "2026-12-05T11:38:00Z",
       "sentiment": "negative",
-      "score": -0.226
+      "score": -0.382
     },
     {
-      "title": "Sabarimala to admit 90,000 pilgrims daily after HC nod for 10,000 extra slots",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kochi/sabarimala-to-admit-90000-pilgrims-daily-after-hc-nod-for-10000-extra-slots/articleshow/136457631.cms",
-      "publishedAt": "2026-12-04T14:34:08Z",
+      "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/44a39bc29ef7d29f",
+      "publishedAt": "2026-12-05T06:51:36Z",
       "sentiment": "positive",
-      "score": 0.202
+      "score": 0.402
+    },
+    {
+      "title": "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+      "publishedAt": "2026-12-05T05:07:39Z",
+      "sentiment": "negative",
+      "score": -0.34
     }
   ],
-  "fetched_at": "2026-12-05T19:38:58.144323"
+  "fetched_at": "2026-12-06T19:37:27.474811"
 }

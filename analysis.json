@@ -1,136 +1,136 @@
 {
-  "overall_tone": "positive",
+  "overall_tone": "negative",
   "counts": {
-    "positive": 6,
-    "negative": 5,
-    "neutral": 4
+    "positive": 4,
+    "negative": 6,
+    "neutral": 5
   },
   "summary_lines": [
-    "6 of 15 headlines lean positive today.",
-    "5 of 15 headlines lean negative today.",
-    "4 of 15 headlines are neutral/mixed today."
+    "4 of 15 headlines lean positive today.",
+    "6 of 15 headlines lean negative today.",
+    "5 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "RBI seeks tighter scrutiny of shadow lenders\u2019 owners, trusts",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-seeks-tighter-scrutiny-of-shadow-lenders-owners-trusts",
-      "publishedAt": "2026-12-11T04:13:51Z",
-      "sentiment": "positive",
-      "score": 0.477
-    },
-    {
-      "title": "Sensex, Nifty slip as Fed signals more hikes",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-as-fed-signals-more-hikes/article71802684.ece",
-      "publishedAt": "2026-12-11T04:11:45Z",
-      "sentiment": "positive",
-      "score": 0.402
-    },
-    {
-      "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS (Excludes NT)",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/988483",
-      "publishedAt": "2026-12-11T04:08:08Z",
+      "title": "Breitbart Business Digest: Stocks Fall Down Warsh's Jackson Hole",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/economy/2026/12/11/breitbart-business-digest-stocks-fall-down-warshs-jackson-hole/",
+      "publishedAt": "2026-12-12T02:10:25Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Tata Investment Corp, Tata Chemicals, Tata Motors PV gain up to 2% as Tata Sons to list within 180 days of nod",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/tata-investment-corp-tata-chemicals-other-group-stocks-in-focus-as-tata-sons-eyes-listing-within-180-days-of-shareholder-nod/articleshow/136642129.cms",
-      "publishedAt": "2026-12-11T03:59:38Z",
+      "title": "Bitcoin Broke From the Nasdaq 100 in Its Crash, Cutting Correlation to 0.47",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/analysis/bitcoin-nasdaq-100-correlation-falls-crypto-crash/",
+      "publishedAt": "2026-12-12T00:44:00Z",
+      "sentiment": "negative",
+      "score": -0.718
+    },
+    {
+      "title": "US stocks end mostly higher and bonds gain as oil drops",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
+      "publishedAt": "2026-12-11T23:32:06Z",
       "sentiment": "positive",
       "score": 0.527
     },
     {
-      "title": "Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/e3b23e90cfc5a305",
-      "publishedAt": "2026-12-11T03:38:14Z",
+      "url": "https://biztoc.com/x/bb6bffb082e90767",
+      "publishedAt": "2026-12-11T22:56:50Z",
+      "sentiment": "negative",
+      "score": -0.229
+    },
+    {
+      "title": "Here\u2019s how bad the Nvidia scandal could get",
+      "source": "Vox",
+      "url": "https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash",
+      "publishedAt": "2026-12-11T21:36:02Z",
+      "sentiment": "negative",
+      "score": -0.751
+    },
+    {
+      "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+      "publishedAt": "2026-12-11T19:28:44Z",
       "sentiment": "negative",
       "score": -0.421
     },
     {
-      "title": "Rahul Gandhi calls forced Tata Sons listing a 'coerced transfer of control'",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/india-news/rahul-gandhi-calls-forced-tata-sons-listing-a-coerced-transfer-of-control-126121100124_1.html",
-      "publishedAt": "2026-12-11T03:19:15Z",
-      "sentiment": "negative",
-      "score": -0.67
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "source": "Federalreserve.gov",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "publishedAt": "2026-12-11T19:15:00Z",
+      "sentiment": "positive",
+      "score": 0.459
     },
     {
-      "title": "'You're next, guys': Rahul Gandhi warns India Inc over 'forced' Tata Sons listing",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/youre-next-guys-rahul-gandhi-warns-india-inc-over-forced-tata-sons-listing/articleshow/136641365.cms",
-      "publishedAt": "2026-12-11T03:10:30Z",
-      "sentiment": "negative",
-      "score": -0.527
-    },
-    {
-      "title": "Tata Sons 'forced' listing a 'coerced transfer of control': Rahul Gandhi says India Inc watches like lambs to the slaughter",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/politics-and-nation/tata-sons-forced-listing-a-coerced-transfer-of-control-rahul-gandhi-says-india-inc-watches-like-lambs-to-the-slaughter/articleshow/136640884.cms",
-      "publishedAt": "2026-12-11T03:00:09Z",
-      "sentiment": "negative",
-      "score": -0.459
-    },
-    {
-      "title": "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html",
-      "publishedAt": "2026-12-11T01:58:30Z",
+      "title": "Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend",
+      "source": "WKMG News 6 & ClickOrlando",
+      "url": "https://www.clickorlando.com/news/politics/2026/12/11/federal-reserves-cook-says-white-house-hearing-is-and-ambush-that-she-wont-attend/",
+      "publishedAt": "2026-12-11T19:07:39Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Tata Sons to complete listing plans within 180 days of nod; Holdco submits IPO roadmap to RBI ahead of deadline",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-to-complete-listing-plans-within-180-days-of-nod-holdco-submits-ipo-roadmap-to-rbi-ahead-of-deadline/articleshow/136639667.cms",
-      "publishedAt": "2026-12-11T01:04:13Z",
+      "title": "Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/Business/wireStory/federal-reserves-cook-white-house-hearing-ambush-attend-138853439",
+      "publishedAt": "2026-12-11T19:02:04Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-tumbles-3-amid-ai-fears-and-interest-hike-trump-blames-feds-insane-policy-rates/articleshow/136639432.cms",
-      "publishedAt": "2026-12-11T00:43:09Z",
-      "sentiment": "negative",
-      "score": -0.637
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "publishedAt": "2026-12-11T18:37:51Z",
+      "sentiment": "positive",
+      "score": 0.34
     },
     {
-      "title": "Higher Rates Put TFS Financial Stock And Regional Bank Deposits In Focus",
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4eb7c0ec0b4dc479",
-      "publishedAt": "2026-12-11T00:35:28Z",
+      "url": "https://biztoc.com/x/ba5ebbcfc44d3d02",
+      "publishedAt": "2026-12-11T18:25:21Z",
+      "sentiment": "negative",
+      "score": -0.402
+    },
+    {
+      "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
+      "publishedAt": "2026-12-11T18:20:07Z",
       "sentiment": "neutral",
-      "score": 0.0
+      "score": -0.026
     },
     {
-      "title": "Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-      "publishedAt": "2026-12-10T23:43:37Z",
-      "sentiment": "positive",
-      "score": 0.421
+      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
+      "publishedAt": "2026-12-11T18:17:28Z",
+      "sentiment": "negative",
+      "score": -0.402
     },
     {
-      "title": "Central Economic Work Conference; Trump says Busan agreement extended; US chip controls; DeepSeek IPO?",
-      "source": "Sinocism.com",
-      "url": "https://sinocism.com/p/central-economic-work-conference-b4f",
-      "publishedAt": "2026-12-10T23:05:46Z",
-      "sentiment": "positive",
-      "score": 0.494
+      "title": "FEDS Note: Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs",
+      "source": "Federalreserve.gov",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "sentiment": "neutral",
+      "score": 0.026
     },
     {
-      "title": "Skydance, Media Shares Shrug Off Market Meltdown As AI & Interest Rates Tank Tech",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/skydance-media-stocks-avoid-market-ai-meltdown-1237247249/",
-      "publishedAt": "2026-12-10T22:39:31Z",
+      "title": "\u2018Their Interest Rate Policy is INSANE!\u2019 Trump slams Federal Reserve as stock market plunges",
+      "source": "Wnd.com",
+      "url": "https://www.wnd.com/2026/12/their-interest-rate-policy-is-insane-trump-slams/",
+      "publishedAt": "2026-12-11T17:37:10Z",
       "sentiment": "positive",
-      "score": 0.637
+      "score": 0.509
     }
   ],
-  "fetched_at": "2026-12-12T04:42:56.722728"
+  "fetched_at": "2026-12-13T03:28:06.839715"
 }

@@ -1,136 +1,136 @@
 {
-  "overall_tone": "negative",
+  "overall_tone": "neutral",
   "counts": {
-    "positive": 3,
-    "negative": 7,
-    "neutral": 5
+    "positive": 4,
+    "negative": 5,
+    "neutral": 6
   },
   "summary_lines": [
-    "3 of 15 headlines lean positive today.",
-    "7 of 15 headlines lean negative today.",
-    "5 of 15 headlines are neutral/mixed today."
+    "4 of 15 headlines lean positive today.",
+    "5 of 15 headlines lean negative today.",
+    "6 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "1970 Oldsmobile 442 Convertible at No Reserve",
-      "source": "Bringatrailer.com",
-      "url": "https://bringatrailer.com/listing/1970-oldsmobile-442-91/",
-      "publishedAt": "2026-12-15T19:20:14Z",
+      "title": "Eagles land two SEC defensive stars in ESPN's 2027 NFL mock draft",
+      "source": "USA Today",
+      "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/12/16/eagles-2027-nfl-mock-draft-dylan-stewart-will-echoles-jordan-davis/93262459007/",
+      "publishedAt": "2026-12-16T16:57:47Z",
       "sentiment": "negative",
-      "score": -0.296
+      "score": -0.402
     },
     {
-      "title": "BofA survey signals investors still bullish despite high volatility, selloff",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/bofa-survey-signals-room-for-further-stock-selloff-as-investors-remain-bullish/articleshow/136770105.cms",
-      "publishedAt": "2026-12-15T19:12:02Z",
+      "title": "Strategy Stock Hits New 52-Week Low As Bitcoin Slides And Preferred Stock Missteps Rattle Saylor Investors",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/strategy-shares-fall-bitcoin-financing-concerns-1880701",
+      "publishedAt": "2026-12-16T16:29:14Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
+      "publishedAt": "2026-12-16T13:59:55Z",
+      "sentiment": "positive",
+      "score": 0.103
+    },
+    {
+      "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/1bd74c3b58448975",
+      "publishedAt": "2026-12-16T13:58:30Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "European shares drop more than 1% on bank sector losses",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/business/2026/12/15/european-shares-drop-more-than-1-on-bank-sector-losses/",
-      "publishedAt": "2026-12-15T17:57:44Z",
-      "sentiment": "negative",
-      "score": -0.382
-    },
-    {
-      "title": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
-      "publishedAt": "2026-12-15T17:37:25Z",
-      "sentiment": "negative",
-      "score": -0.471
-    },
-    {
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "publishedAt": "2026-12-15T17:29:27Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Ananya Birla-led Svatantra Microfin raises \u20b9631 cr from anchor investors",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
-      "publishedAt": "2026-12-15T17:23:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "The $25 trillion AI wipeout looming: Top strategist warns 11 of the last 12 recessions came with a business-investment spike like this one",
+      "title": "Plaid CFO on why AI giants are turning to its financial data network",
       "source": "Fortune",
-      "url": "https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman/",
-      "publishedAt": "2026-12-15T16:53:10Z",
-      "sentiment": "positive",
-      "score": 0.34
-    },
-    {
-      "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
-      "publishedAt": "2026-12-15T16:14:00Z",
-      "sentiment": "negative",
-      "score": -0.421
-    },
-    {
-      "title": "Why Did The Nikkei 225 Fall Today? Tokyo Stocks Slide 0.83% As AI Bubble Fears And Fed Hikes Hit SoftBank",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/nikkei-falls-ai-rate-worries-tech-stocks-1880549",
-      "publishedAt": "2026-12-15T15:33:04Z",
-      "sentiment": "negative",
-      "score": -0.421
-    },
-    {
-      "title": "KOSPI Plunges 2.36% And Briefly Breaks 5,000 As Foreigners Dump $2 Billion Of Korean Shares On AI, Fed Fears",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/south-korea-kospi-falls-below-5000-chip-stocks-1880551",
-      "publishedAt": "2026-12-15T15:33:01Z",
-      "sentiment": "negative",
-      "score": -0.494
-    },
-    {
-      "title": "Emily and Lyle\u2019s Story: The Balanced Account -- May 1919",
-      "source": "Blogger.com",
-      "url": "https://www.blogger.com/browser-not-supported/?ref=/comment/fullpage/post/26204193/7753775799430214433",
-      "publishedAt": "2026-12-15T14:10:00Z",
+      "url": "https://fortune.com/2026/12/16/plaid-cfo-financial-data-network-attracting-ai-giants/",
+      "publishedAt": "2026-12-16T13:43:22Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Play On Philly Gets A Surprise $4.5 Million From MacKenzie Scott",
-      "source": "The Philadelphia Inquirer",
-      "url": "https://www.inquirer.com/arts/play-on-philly-mackenzie-scott-yield-giving-gift-20261214.html",
-      "publishedAt": "2026-12-15T14:04:00Z",
+      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
+      "publishedAt": "2026-12-16T13:21:47Z",
       "sentiment": "positive",
-      "score": 0.542
+      "score": 0.296
     },
     {
-      "title": "In a Market on Fire, Starwood\u2019s Heavy Hitters Are Slaying the Dragon",
-      "source": "Commercial Observer",
-      "url": "https://commercialobserver.com/2026/12/starwood-pollack-dimodica-eglit-schuh-real-estate/",
-      "publishedAt": "2026-12-15T14:00:16Z",
-      "sentiment": "negative",
-      "score": -0.34
-    },
-    {
-      "title": "Disney Addresses Commercial Rental & Reservation Walking Rule Changes at 2026 DVC Member Meeting",
-      "source": "Disneytouristblog.com",
-      "url": "https://www.disneytouristblog.com/disney-addresses-commercial-rental-reservation-walking-rule-changes-at-2026-dvc-member-meeting/",
-      "publishedAt": "2026-12-15T13:56:20Z",
+      "title": "HS2 6-monthly report to Parliament: December 2026",
+      "source": "Www.gov.uk",
+      "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026",
+      "publishedAt": "2026-12-16T13:08:33Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "title": "Our Most-Read Stories of 2026",
+      "source": "Yale.edu",
+      "url": "https://insights.som.yale.edu/insights/most-read-stories-of-2026",
+      "publishedAt": "2026-12-16T13:06:17Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "This InDesign Product Catalog Template by RedGiant Is a Print-Ready Catalog in 16 Editable Pages",
+      "source": "Weandthecolor.com",
+      "url": "https://weandthecolor.com/this-indesign-product-catalog-template-by-redgiant-is-a-print-ready-catalog-in-16-editable-pages/213915",
+      "publishedAt": "2026-12-16T12:55:53Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "NZ residents told to stock three days of essentials amid cyber threats",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
+      "publishedAt": "2026-12-16T12:08:01Z",
+      "sentiment": "negative",
+      "score": -0.421
+    },
+    {
+      "title": "Sensex Stocks To Buy For 2027: SBI, HCLTech And ICICI Bank Lead Broker Picks As Morgan Stanley Sees 95,000",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/indian-stocks-brokers-favour-2027-1880625",
+      "publishedAt": "2026-12-16T12:06:47Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "5 ASX 200 Stocks To Buy In 2027: UBS Backs Light & Wonder, Megaport And CSL As Market Slides Into Year-End",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/ubs-five-asx-stock-picks-2027-1880633",
+      "publishedAt": "2026-12-16T12:05:15Z",
+      "sentiment": "negative",
+      "score": -0.052
+    },
+    {
+      "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/Business/wireStory/ai-driven-stock-market-boom-powers-consumer-spending-138967427",
+      "publishedAt": "2026-12-16T11:54:15Z",
+      "sentiment": "negative",
+      "score": -0.402
+    },
+    {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "publishedAt": "2026-12-15T13:50:28Z",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "publishedAt": "2026-12-16T11:00:02Z",
       "sentiment": "positive",
-      "score": 0.392
+      "score": 0.494
+    },
+    {
+      "title": "The Bear\u2019s Den: Injuries, Stadiums and Bills (the Buffalo kind)",
+      "source": "Windy City Gridiron",
+      "url": "https://www.windycitygridiron.com/chicago-bears-news/129932/chicago-bears-news-injuries-stadiums-and-bills-the-buffalo-kind",
+      "publishedAt": "2026-12-16T11:00:00Z",
+      "sentiment": "positive",
+      "score": 0.527
     }
   ],
-  "fetched_at": "2026-12-16T20:31:59.635759"
+  "fetched_at": "2026-12-17T17:25:01.396183"
 }

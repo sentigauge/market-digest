@@ -1,136 +1,136 @@
 {
   "overall_tone": "neutral",
   "counts": {
-    "positive": 4,
-    "negative": 5,
-    "neutral": 6
+    "positive": 6,
+    "negative": 2,
+    "neutral": 7
   },
   "summary_lines": [
-    "4 of 15 headlines lean positive today.",
-    "5 of 15 headlines lean negative today.",
-    "6 of 15 headlines are neutral/mixed today."
+    "6 of 15 headlines lean positive today.",
+    "2 of 15 headlines lean negative today.",
+    "7 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Eagles land two SEC defensive stars in ESPN's 2027 NFL mock draft",
-      "source": "USA Today",
-      "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/12/16/eagles-2027-nfl-mock-draft-dylan-stewart-will-echoles-jordan-davis/93262459007/",
-      "publishedAt": "2026-12-16T16:57:47Z",
+      "title": "FEDS Paper: The Main Monetary Policy Shock",
+      "source": "Federalreserve.gov",
+      "url": "https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm",
+      "publishedAt": "2026-12-17T16:58:00Z",
       "sentiment": "negative",
-      "score": -0.402
+      "score": -0.382
     },
     {
-      "title": "Strategy Stock Hits New 52-Week Low As Bitcoin Slides And Preferred Stock Missteps Rattle Saylor Investors",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/strategy-shares-fall-bitcoin-financing-concerns-1880701",
-      "publishedAt": "2026-12-16T16:29:14Z",
+      "title": "Seiko's premium Marinemaster limited-edition green dive watch gets wider release",
+      "source": "Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Seiko-s-premium-Marinemaster-limited-edition-green-dive-watch-gets-wider-release.1481813.0.html",
+      "publishedAt": "2026-12-17T14:53:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites",
+      "source": "Plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364455",
+      "publishedAt": "2026-12-17T14:00:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Vegan Black Bean Soup",
+      "source": "Dreenaburton.com",
+      "url": "https://dreenaburton.com/vegan-black-bean-soup/",
+      "publishedAt": "2026-12-17T13:48:36Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Tata Sons IPO: A battle that goes beyond listing, raises questions over who controls the Tata empire",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-ipo-a-battle-that-goes-beyond-listing-raises-questions-over-who-controls-the-tata-empire/articleshow/136820291.cms",
+      "publishedAt": "2026-12-17T12:33:58Z",
       "sentiment": "negative",
-      "score": -0.273
+      "score": -0.382
     },
     {
-      "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
-      "source": "NBC News",
-      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
-      "publishedAt": "2026-12-16T13:59:55Z",
-      "sentiment": "positive",
-      "score": 0.103
-    },
-    {
-      "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1bd74c3b58448975",
-      "publishedAt": "2026-12-16T13:58:30Z",
+      "title": "Why Asia's resilience warrants caution for India",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/opinion/online-views/why-asias-resilience-warrants-caution-for-india-11797410490976.html",
+      "publishedAt": "2026-12-17T10:31:12Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Plaid CFO on why AI giants are turning to its financial data network",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/16/plaid-cfo-financial-data-network-attracting-ai-giants/",
-      "publishedAt": "2026-12-16T13:43:22Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-      "publishedAt": "2026-12-16T13:21:47Z",
-      "sentiment": "positive",
-      "score": 0.296
-    },
-    {
-      "title": "HS2 6-monthly report to Parliament: December 2026",
-      "source": "Www.gov.uk",
-      "url": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026",
-      "publishedAt": "2026-12-16T13:08:33Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Our Most-Read Stories of 2026",
-      "source": "Yale.edu",
-      "url": "https://insights.som.yale.edu/insights/most-read-stories-of-2026",
-      "publishedAt": "2026-12-16T13:06:17Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "This InDesign Product Catalog Template by RedGiant Is a Print-Ready Catalog in 16 Editable Pages",
-      "source": "Weandthecolor.com",
-      "url": "https://weandthecolor.com/this-indesign-product-catalog-template-by-redgiant-is-a-print-ready-catalog-in-16-editable-pages/213915",
-      "publishedAt": "2026-12-16T12:55:53Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "NZ residents told to stock three days of essentials amid cyber threats",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
-      "publishedAt": "2026-12-16T12:08:01Z",
-      "sentiment": "negative",
-      "score": -0.421
-    },
-    {
-      "title": "Sensex Stocks To Buy For 2027: SBI, HCLTech And ICICI Bank Lead Broker Picks As Morgan Stanley Sees 95,000",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/indian-stocks-brokers-favour-2027-1880625",
-      "publishedAt": "2026-12-16T12:06:47Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "5 ASX 200 Stocks To Buy In 2027: UBS Backs Light & Wonder, Megaport And CSL As Market Slides Into Year-End",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/ubs-five-asx-stock-picks-2027-1880633",
-      "publishedAt": "2026-12-16T12:05:15Z",
-      "sentiment": "negative",
-      "score": -0.052
-    },
-    {
-      "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/Business/wireStory/ai-driven-stock-market-boom-powers-consumer-spending-138967427",
-      "publishedAt": "2026-12-16T11:54:15Z",
-      "sentiment": "negative",
-      "score": -0.402
-    },
-    {
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "title": "Treasury yields rise as stocks recover and oil climbs",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "publishedAt": "2026-12-16T11:00:02Z",
+      "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-17T09:59:56Z",
       "sentiment": "positive",
-      "score": 0.494
+      "score": 0.202
     },
     {
-      "title": "The Bear\u2019s Den: Injuries, Stadiums and Bills (the Buffalo kind)",
-      "source": "Windy City Gridiron",
-      "url": "https://www.windycitygridiron.com/chicago-bears-news/129932/chicago-bears-news-injuries-stadiums-and-bills-the-buffalo-kind",
-      "publishedAt": "2026-12-16T11:00:00Z",
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+      "publishedAt": "2026-12-17T08:17:35Z",
+      "sentiment": "positive",
+      "score": 0.542
+    },
+    {
+      "title": "NYC\u2019s comptroller says the AI boom brought $12 billion in new taxes and left the city 6 days of savings",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/17/ai-boom-bust-new-york-city-nyc-rainy-day-fund-comptroller/",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms",
+      "publishedAt": "2026-12-17T07:26:17Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Ben\u2019s Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
+      "source": "Fratellowatches.com",
+      "url": "https://www.fratellowatches.com/bens-best-watches-of-2026-featuring-fears-orient-star-patek-philippe-and-more/",
+      "publishedAt": "2026-12-17T06:00:46Z",
+      "sentiment": "positive",
+      "score": 0.34
+    },
+    {
+      "title": "Crypto Falls as Dollar Strength and Fed Rate-Hike Bets Weigh on Digital Assets",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-17-crypto-falls-rate-hike-bets-digital-assets.html",
+      "publishedAt": "2026-12-17T06:00:00Z",
+      "sentiment": "positive",
+      "score": 0.599
+    },
+    {
+      "title": "Trump Family Crypto Holdings Shed Nearly $4 Billion in 2026 as Token Values, Stablecoin Circulation and Media Assets Decline",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-17-trump-family-wealth-crypto-linked-holdings-evaporate.html",
+      "publishedAt": "2026-12-17T06:00:00Z",
       "sentiment": "positive",
       "score": 0.527
+    },
+    {
+      "title": "Three Rotating Discs Replace the Hands on a 705-Piece Japan-Only Watch",
+      "source": "The Gadgeteer",
+      "url": "https://the-gadgeteer.com/2026/12/16/seiko-star-time-the-moment-hhm001j-rotating-discs/",
+      "publishedAt": "2026-12-17T02:24:42Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "SpiceJet Extends Flight Suspension Until December 31; US-Based Investor hints at Investments",
+      "source": "Livefromalounge.com",
+      "url": "https://livefromalounge.com/spicejet-extends-flight-suspension-until-december-31-us-based-investor-hints-at-investments/",
+      "publishedAt": "2026-12-17T01:58:43Z",
+      "sentiment": "positive",
+      "score": 0.128
     }
   ],
-  "fetched_at": "2026-12-17T17:25:01.396183"
+  "fetched_at": "2026-12-18T17:02:05.668433"
 }

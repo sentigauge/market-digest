@@ -1,135 +1,136 @@
 {
-  "overall_tone": "positive",
+  "overall_tone": "neutral",
   "counts": {
-    "positive": 9,
-    "negative": 0,
-    "neutral": 6
+    "positive": 4,
+    "negative": 3,
+    "neutral": 8
   },
   "summary_lines": [
-    "9 of 15 headlines lean positive today.",
-    "6 of 15 headlines are neutral/mixed today."
+    "4 of 15 headlines lean positive today.",
+    "3 of 15 headlines lean negative today.",
+    "8 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Year in Review: Glen Eden - how a historic Wairarapa farm diversified with crops, tourism and tech",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/the-country/news/year-in-review-glen-eden-how-a-historic-wairarapa-farm-diversified-with-crops-tourism-and-tech/W22LTDY7GJG7JKC4OA563GLYJQ/",
-      "publishedAt": "2026-12-18T16:01:00Z",
+      "title": "Trying to navigate the Rams Injured Reserve List",
+      "source": "Turf Show Times",
+      "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/157723/rams-nfl-playoffs-injured-reserve-list",
+      "publishedAt": "2026-12-19T16:02:00Z",
+      "sentiment": "negative",
+      "score": -0.402
+    },
+    {
+      "title": "Former SEC branch chief: Who regulates the government when it buys stocks?",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/19/treasury-exchange-stabilization-fund-stock-purchases-nvidia-sec-rules/",
+      "publishedAt": "2026-12-19T13:00:00Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "A 46.5mm Solar Dive Watch Series Brings Eight Months of Dark Reserve",
-      "source": "The Gadgeteer",
-      "url": "https://the-gadgeteer.com/2026/12/18/casio-mtp-s130-solar-dive-watch-series-four-colorways/",
-      "publishedAt": "2026-12-18T14:30:00Z",
+      "title": "High-yield opportunities are here: Here\u2019s how to navigate them",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/big-story/high-yield-opportunities-are-here-heres-how-to-navigate-them/article71826713.ece",
+      "publishedAt": "2026-12-19T12:02:04Z",
+      "sentiment": "positive",
+      "score": 0.382
+    },
+    {
+      "title": "How to Write a Master Services Agreement: A Practical Guide",
+      "source": "Millo.co",
+      "url": "https://millo.co/how-to-write-a-master-services-agreement",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "sentiment": "positive",
+      "score": 0.494
+    },
+    {
+      "title": "The Economy at the End of the World: Michael Hudson and Ryan Perkins",
+      "source": "Nakedcapitalism.com",
+      "url": "https://www.nakedcapitalism.com/2026/12/the-economy-at-the-end-of-the-world-michael-hudson-and-ryan-perkins.html",
+      "publishedAt": "2026-12-19T11:57:27Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "publishedAt": "2026-12-18T14:16:19Z",
+      "title": "How to Start a Food Truck Business: Real Costs, Permits, and 9 Practical Steps",
+      "source": "Addicted2success.com",
+      "url": "https://addicted2success.com/business-advice/how-to-start-a-food-truck-business/",
+      "publishedAt": "2026-12-19T07:13:13Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Nasdaq Dow S&P 500 futures and top movers: US stocks to watch today, December 18: Can Wall Street extend its rally as Nasdaq, Dow and S&P 500 futures slip? Nvidia, Micron, AMD and Nike in focus",
+      "title": "Gold and Silver in 2026: From record highs to sharp corrections, What lies ahead in 2027?",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/world/business/us-stocks-to-watch-today-december-18-can-wall-street-extend-its-rally-as-nasdaq-dow-and-sp-500-futures-slip-nvidia-micron-amd-and-nike-in-focus/articleshow/136853807.cms",
-      "publishedAt": "2026-12-18T14:10:07Z",
-      "sentiment": "positive",
-      "score": 0.361
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+      "publishedAt": "2026-12-19T06:14:07Z",
+      "sentiment": "negative",
+      "score": -0.421
     },
     {
-      "title": "Prices of agri commodities set to rise in 2027, but energy and metals rates may ease",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/prices-of-agri-commodities-set-to-rise-in-2027-but-energy-and-metals-rates-may-ease/article71831515.ece",
-      "publishedAt": "2026-12-18T13:55:10Z",
-      "sentiment": "positive",
-      "score": 0.71
-    },
-    {
-      "title": "Mortgage Rates Today, Friday, December 18: Solidly Above 7%",
-      "source": "NerdWallet",
-      "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-friday-december-18-2026",
-      "publishedAt": "2026-12-18T13:42:46Z",
+      "title": "Homecooked meals: Veg and non-veg thalis now cost 11% more as price of onions, rice and pulses push food expenses higher",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/homecooked-meals-veg-and-non-veg-thalis-now-cost-11-more-as-price-of-onions-rice-and-pulses-push-food-expenses-higher-11797653567796.html",
+      "publishedAt": "2026-12-19T06:01:27Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "\"More Inclined To Sell Rallies Than Buy Dips\": Futures Slip As Micron Crashes The Gamma Claus Party On Record $7.6 Trillion OpEx Day",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/more-inclined-sell-rallies-buy-dips-futures-slip-micron-crashes-gamma-claus-party-record-76",
-      "publishedAt": "2026-12-18T13:30:01Z",
-      "sentiment": "positive",
-      "score": 0.402
+      "title": "221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/expert-view/221-companies-in-ipo-pipeline-nuvamas-shiv-sehgal-on-dalal-streets-next-big-liquidity-test/articleshow/136869848.cms",
+      "publishedAt": "2026-12-19T05:54:01Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "Energy Edits Newsletter for December 18, 2026",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/newsletter/bl-energy/energy-edits-newsletter-for-december-18-2026/article71831195.ece",
-      "publishedAt": "2026-12-18T12:21:01Z",
-      "sentiment": "positive",
-      "score": 0.273
+      "title": "What Is a Central Bank and What Does It Do",
+      "source": "Positivelypositive.com",
+      "url": "https://positivelypositive.com/what-is-central-bank/",
+      "publishedAt": "2026-12-19T05:50:03Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "publishedAt": "2026-12-18T12:00:01Z",
-      "sentiment": "positive",
-      "score": 0.84
+      "title": "10% off Sitewide (Online Only) + $10 Delivery ($0 C&C/ $99 Order) @ BWS",
+      "source": "Ozbargain.com.au",
+      "url": "https://www.ozbargain.com.au/node/989617",
+      "publishedAt": "2026-12-19T04:24:03Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "The opinion polls and K.M.\u2019s \u201cfor even better days\u201d, the catering, the whispers and the\u2026 slightly damp one, Zain\u2019s and Petretzikis\u2019 real estate ventures, Paros\u2019s new port",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/18/the-opinion-polls-and-k-m-s-for-even-better-days-the-catering-the-whispers-and-the-slightly-damp-one-zains-and-petretzikis-real-estate-ventures/",
-      "publishedAt": "2026-12-18T11:57:59Z",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "publishedAt": "2026-12-19T04:13:14Z",
+      "sentiment": "positive",
+      "score": 0.459
+    },
+    {
+      "title": "The Federal Reserve: A Century of Monetary Manipulation, Inflation, and Economic Crises",
+      "source": "Lewrockwell.com",
+      "url": "https://www.lewrockwell.com/2026/12/no_author/the-federal-reserve-a-century-of-monetary-manipulation-inflation-and-economic-crises/",
+      "publishedAt": "2026-12-19T04:01:00Z",
+      "sentiment": "negative",
+      "score": -0.296
+    },
+    {
+      "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "publishedAt": "2026-12-19T03:42:49Z",
       "sentiment": "positive",
       "score": 0.44
     },
     {
-      "title": "New GTFS Uniswap Pair Records Just $0.16 in Daily Trading Volume",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/altcoins/new-gtfs-uniswap-pair-records-just-0-16-in-daily-trading-volume/",
-      "publishedAt": "2026-12-18T11:09:32Z",
+      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
+      "source": "Khabarhub.com",
+      "url": "https://english.khabarhub.com/2026/19/579918/",
+      "publishedAt": "2026-12-19T02:15:33Z",
       "sentiment": "neutral",
       "score": 0.0
-    },
-    {
-      "title": "Show HN: Qwen4-m3pro-turbo \u2013 standalone C++20/Metal 4 runtime for 36GB Macs",
-      "source": "Github.com",
-      "url": "https://github.com/fiale-plus/qwen4-m3pro-turbo",
-      "publishedAt": "2026-12-18T09:53:15Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "RBI board takes stock of global economic outlook, domestic challenges at year-end meeting",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-board-takes-stock-of-global-economic-outlook-domestic-challenges-at-year-end-meeting/article71830327.ece",
-      "publishedAt": "2026-12-18T08:57:21Z",
-      "sentiment": "positive",
-      "score": 0.077
-    },
-    {
-      "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
-      "publishedAt": "2026-12-18T08:07:44Z",
-      "sentiment": "positive",
-      "score": 0.637
-    },
-    {
-      "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-      "publishedAt": "2026-12-18T08:07:44Z",
-      "sentiment": "positive",
-      "score": 0.202
     }
   ],
-  "fetched_at": "2026-12-19T16:12:11.726436"
+  "fetched_at": "2026-12-20T16:28:46.953915"
 }

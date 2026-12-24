@@ -2,135 +2,135 @@
   "overall_tone": "positive",
   "counts": {
     "positive": 6,
-    "negative": 4,
-    "neutral": 5
+    "negative": 3,
+    "neutral": 6
   },
   "summary_lines": [
     "6 of 15 headlines lean positive today.",
-    "4 of 15 headlines lean negative today.",
-    "5 of 15 headlines are neutral/mixed today."
+    "3 of 15 headlines lean negative today.",
+    "6 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-      "publishedAt": "2026-12-22T17:15:35Z",
-      "sentiment": "positive",
-      "score": 0.103
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
+      "publishedAt": "2026-12-23T17:40:18Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-      "publishedAt": "2026-12-22T17:15:35Z",
-      "sentiment": "positive",
-      "score": 0.103
-    },
-    {
-      "title": "When the Card Readers Die: How Much Cash You Actually Need When the Grid Goes Down \u2014 and Why the Honest Answer Is Smaller, Stranger, and More Specific Than You\u00a0Think",
-      "source": "Activistpost.com",
-      "url": "https://activistpost.com/when-the-card-readers-die-how-much-cash-you-actually-need-when-the-grid-goes-down-and-why-the-honest-answer-is-smaller-stranger-and-more-specific-than-you-think/",
-      "publishedAt": "2026-12-22T17:00:00Z",
-      "sentiment": "negative",
-      "score": -0.153
-    },
-    {
-      "title": "US recession risk rises in 2027, though economic fundamentals remain sound",
+      "title": "Business@2026: Looking back at a year of deals, debuts and disputes",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/opinion/columns/us-recession-risk-rises-in-2027-though-economic-fundamentals-remain-sound-126122201324_1.html",
-      "publishedAt": "2026-12-22T16:38:03Z",
+      "url": "https://www.business-standard.com/industry/news/business-2026-looking-back-at-a-year-of-deals-debuts-and-disputes-126122301142_1.html",
+      "publishedAt": "2026-12-23T17:19:04Z",
       "sentiment": "negative",
-      "score": -0.599
+      "score": -0.273
     },
     {
-      "title": "Morgan Stanley sees 4 bottom signals for stocks, 3-month Fed turn",
+      "title": "Strategy Stock Slips: What's Happening?",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/678a04430872c5bd",
-      "publishedAt": "2026-12-22T16:07:40Z",
+      "url": "https://biztoc.com/x/61d5e6c612525f27",
+      "publishedAt": "2026-12-23T16:20:54Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Dow Jones Holds Near 50,000 as Chip Sell-Off Hits Wall Street and Consumer Confidence Plunges to 92.2",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/dow-near-50000-chip-selloff-consumer-confidence-1881583",
-      "publishedAt": "2026-12-22T16:00:55Z",
-      "sentiment": "positive",
-      "score": 0.511
-    },
-    {
-      "title": "Consumer Confidence Reverses Post-Election Gains...",
-      "source": "Yahoo Entertainment",
-      "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html",
-      "publishedAt": "2026-12-22T16:00:18Z",
-      "sentiment": "positive",
-      "score": 0.691
-    },
-    {
-      "title": "Luxury Home Sector Braces Itself for 2027 as U.S. Tightens Purse\u00a0Strings",
-      "source": "WWD",
-      "url": "https://wwd.com/home-design/furniture/luxury-home-sector-challenges-2027-us-steep-declines-1239509413/",
-      "publishedAt": "2026-12-22T15:59:29Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Four investing themes emerging on Wall Street for 2027",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
-      "publishedAt": "2026-12-22T12:41:13Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-      "publishedAt": "2026-12-22T11:13:21Z",
+      "title": "Here are the two very different AI market visions taking shape for next year",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/ab6e018844f1758a",
+      "publishedAt": "2026-12-23T16:05:30Z",
       "sentiment": "positive",
       "score": 0.226
     },
     {
-      "title": "Why payment delays to small firms need to be made visible on balance sheets",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/opinion/online-views/why-payment-delays-to-small-firms-need-to-be-made-visible-on-balance-sheets-11797860362568.html",
-      "publishedAt": "2026-12-22T10:30:19Z",
+      "title": "Ecommerce Automation: 7 Essential Workflows to Scale Your Online Business",
+      "source": "Addicted2success.com",
+      "url": "https://addicted2success.com/scale-your-business/ecommerce-automation-7-essential-workflows-scale-online-business/",
+      "publishedAt": "2026-12-23T16:04:05Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Indian equities in a rare sweet spot for 2027: Baroda BNP Paribas MF",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/indian-equities-in-a-rare-sweet-spot-for-2027-baroda-bnp-paribas-mf-126122200433_1.html",
-      "publishedAt": "2026-12-22T07:27:21Z",
+      "title": "WTI Extends Slide After Surprise Crude Build, Cushing Jump; SPR Drained For 10th Straight Week",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/energy/wti-extends-slide-after-surprise-crude-build-cushing-jump-spr-drained-10th-straight-week",
+      "publishedAt": "2026-12-23T15:40:41Z",
+      "sentiment": "negative",
+      "score": -0.402
+    },
+    {
+      "title": "Dollar gains as inflation, growth data back Fed hike bets",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
+      "publishedAt": "2026-12-23T15:17:53Z",
       "sentiment": "positive",
-      "score": 0.459
+      "score": 0.612
     },
     {
-      "title": "ASX Winners and Losers of 2026: Codan Soars 145% While Tuas Crashes as Tech and Healthcare Stocks Get Crushed",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/asx-200-2026-biggest-winners-losers-1881532",
-      "publishedAt": "2026-12-22T05:23:41Z",
-      "sentiment": "negative",
-      "score": -0.477
+      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
+      "publishedAt": "2026-12-23T12:40:04Z",
+      "sentiment": "positive",
+      "score": 0.599
     },
     {
-      "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
-      "source": "SiliconANGLE News",
-      "url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
-      "publishedAt": "2026-12-22T05:21:22Z",
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "publishedAt": "2026-12-23T12:28:09Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "India's corporate year in review: The big deals, battles and controversies",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/companies/news/india-s-corporate-year-in-review-the-big-deals-battles-and-controversies-126122200240_1.html",
-      "publishedAt": "2026-12-22T05:14:20Z",
+      "title": "Mykonos Reading Weeks in a Screen Free Villa",
+      "source": "The-digital-reader.com",
+      "url": "https://the-digital-reader.com/mykonos-reading-weeks-in-a-screen-free-villa/",
+      "publishedAt": "2026-12-23T11:16:49Z",
+      "sentiment": "positive",
+      "score": 0.511
+    },
+    {
+      "title": "AI chip curbs await Trump\u2019s call as China reportedly weighs retaliation",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+      "publishedAt": "2026-12-23T11:12:49Z",
+      "sentiment": "positive",
+      "score": 0.103
+    },
+    {
+      "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/",
+      "publishedAt": "2026-12-23T11:03:18Z",
       "sentiment": "negative",
-      "score": -0.382
+      "score": -0.105
+    },
+    {
+      "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/ee54d10166fe25c2",
+      "publishedAt": "2026-12-23T10:41:01Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Currency futures trading up as regulators ease curbs",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/currency-futures-trading-up-as-regulators-ease-curbs/article64604489.ece",
+      "publishedAt": "2026-12-23T10:05:06Z",
+      "sentiment": "positive",
+      "score": 0.361
+    },
+    {
+      "title": "Indonesia may need rice imports in 2027 as drought hits production",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/indonesia-may-need-rice-imports-in-2027-drought-hits-production-6733906",
+      "publishedAt": "2026-12-23T09:01:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
     }
   ],
-  "fetched_at": "2026-12-23T18:22:20.561850"
+  "fetched_at": "2026-12-24T18:01:18.974466"
 }

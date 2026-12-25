@@ -1,136 +1,136 @@
 {
   "overall_tone": "positive",
   "counts": {
-    "positive": 6,
+    "positive": 7,
     "negative": 3,
-    "neutral": 6
+    "neutral": 5
   },
   "summary_lines": [
-    "6 of 15 headlines lean positive today.",
+    "7 of 15 headlines lean positive today.",
     "3 of 15 headlines lean negative today.",
-    "6 of 15 headlines are neutral/mixed today."
+    "5 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-      "publishedAt": "2026-12-23T17:40:18Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Business@2026: Looking back at a year of deals, debuts and disputes",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/industry/news/business-2026-looking-back-at-a-year-of-deals-debuts-and-disputes-126122301142_1.html",
-      "publishedAt": "2026-12-23T17:19:04Z",
-      "sentiment": "negative",
-      "score": -0.273
-    },
-    {
-      "title": "Strategy Stock Slips: What's Happening?",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/61d5e6c612525f27",
-      "publishedAt": "2026-12-23T16:20:54Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Here are the two very different AI market visions taking shape for next year",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/ab6e018844f1758a",
-      "publishedAt": "2026-12-23T16:05:30Z",
-      "sentiment": "positive",
-      "score": 0.226
-    },
-    {
-      "title": "Ecommerce Automation: 7 Essential Workflows to Scale Your Online Business",
-      "source": "Addicted2success.com",
-      "url": "https://addicted2success.com/scale-your-business/ecommerce-automation-7-essential-workflows-scale-online-business/",
-      "publishedAt": "2026-12-23T16:04:05Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "WTI Extends Slide After Surprise Crude Build, Cushing Jump; SPR Drained For 10th Straight Week",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/energy/wti-extends-slide-after-surprise-crude-build-cushing-jump-spr-drained-10th-straight-week",
-      "publishedAt": "2026-12-23T15:40:41Z",
-      "sentiment": "negative",
-      "score": -0.402
-    },
-    {
-      "title": "Dollar gains as inflation, growth data back Fed hike bets",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-      "publishedAt": "2026-12-23T15:17:53Z",
-      "sentiment": "positive",
-      "score": 0.612
-    },
-    {
-      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
-      "publishedAt": "2026-12-23T12:40:04Z",
-      "sentiment": "positive",
-      "score": 0.599
-    },
-    {
-      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "publishedAt": "2026-12-23T12:28:09Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Mykonos Reading Weeks in a Screen Free Villa",
-      "source": "The-digital-reader.com",
-      "url": "https://the-digital-reader.com/mykonos-reading-weeks-in-a-screen-free-villa/",
-      "publishedAt": "2026-12-23T11:16:49Z",
-      "sentiment": "positive",
-      "score": 0.511
-    },
-    {
-      "title": "AI chip curbs await Trump\u2019s call as China reportedly weighs retaliation",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
-      "publishedAt": "2026-12-23T11:12:49Z",
-      "sentiment": "positive",
-      "score": 0.103
-    },
-    {
-      "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/",
-      "publishedAt": "2026-12-23T11:03:18Z",
-      "sentiment": "negative",
-      "score": -0.105
-    },
-    {
-      "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/ee54d10166fe25c2",
-      "publishedAt": "2026-12-23T10:41:01Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Currency futures trading up as regulators ease curbs",
+      "title": "Top Business & Market Headlines Today \u2014 BL Morning Report, December 25, 2026",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/currency-futures-trading-up-as-regulators-ease-curbs/article64604489.ece",
-      "publishedAt": "2026-12-23T10:05:06Z",
+      "url": "https://www.thehindubusinessline.com/multimedia/audio/bl-morning-report-december-25-2026/article71852811.ece",
+      "publishedAt": "2026-12-24T16:25:11Z",
+      "sentiment": "positive",
+      "score": 0.703
+    },
+    {
+      "title": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/24/business/dow-jumps-400-points-wall-street-on-track-for-winning-week-as-investors-bet-on-santa-rally/",
+      "publishedAt": "2026-12-24T16:04:24Z",
+      "sentiment": "positive",
+      "score": 0.527
+    },
+    {
+      "title": "Editors' Picks: Our Favorite Watches Of 2026",
+      "source": "HODINKEE",
+      "url": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
+      "publishedAt": "2026-12-24T16:00:00Z",
+      "sentiment": "positive",
+      "score": 0.459
+    },
+    {
+      "title": "NRI deposits attract $126.3 bn in net inflows during April-October FY27",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html",
+      "publishedAt": "2026-12-24T15:21:48Z",
       "sentiment": "positive",
       "score": 0.361
     },
     {
-      "title": "Indonesia may need rice imports in 2027 as drought hits production",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-may-need-rice-imports-in-2027-drought-hits-production-6733906",
-      "publishedAt": "2026-12-23T09:01:00Z",
+      "title": "Are Banks and Post Offices Open on Christmas Eve and Christmas Day? Mail, Branch Hours and Federal Closure",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/us-post-offices-banks-christmas-eve-hours-1881781",
+      "publishedAt": "2026-12-24T15:08:57Z",
       "sentiment": "neutral",
       "score": 0.0
+    },
+    {
+      "title": "2026 Housing Market Year In Review: How Low Can You Go?",
+      "source": "Redfin.com",
+      "url": "https://www.redfin.com/blog/housing-market-year-in-review-2026/",
+      "publishedAt": "2026-12-24T14:00:18Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "Pension scheme revision set to raise PSBs' annuity provisions",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/pension-scheme-revision-set-to-raise-psbs-annuity-provisions/articleshow/136738987.cms",
+      "publishedAt": "2026-12-24T13:38:36Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Who is Tom Lee? Fundstrat co-founder defends whopping $188 Million Bitmine pay package",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/people/who-is-tom-lee-fundstrat-co-founder-defends-whopping-188-million-bitmine-pay-package-11798117311342.html",
+      "publishedAt": "2026-12-24T13:19:19Z",
+      "sentiment": "negative",
+      "score": -0.103
+    },
+    {
+      "title": "4 year-end money moves, from a new $2,000 charity tax break to a 6.3-point credit card rate cut",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/24/year-end-money-moves-credit-card-rate-401k-fsa-charity/",
+      "publishedAt": "2026-12-24T11:10:00Z",
+      "sentiment": "positive",
+      "score": 0.511
+    },
+    {
+      "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+      "publishedAt": "2026-12-24T09:54:10Z",
+      "sentiment": "positive",
+      "score": 0.318
+    },
+    {
+      "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
+      "publishedAt": "2026-12-24T09:23:29Z",
+      "sentiment": "positive",
+      "score": 0.296
+    },
+    {
+      "title": "From feeding a few elders to a whole community, long-standing Kahnaw\u00e0:ke food bank stretched thin",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/montreal/kateri-food-basket-food-bank-kahnawa-ke-9.7453894",
+      "publishedAt": "2026-12-24T09:00:00Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+      "publishedAt": "2026-12-24T07:13:46Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR",
+      "source": "Metr.org",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "publishedAt": "2026-12-24T05:47:02Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Greece\u2019s public debt resilient in 2027, with less borrowing, ample cash reserves and faster bailout loan repayments",
+      "source": "Protothema.gr",
+      "url": "https://en.protothema.gr/2026/12/24/greeces-public-debt-resilient-in-2027-with-less-borrowing-ample-cash-reserves-and-faster-bailout-loan-repayments/",
+      "publishedAt": "2026-12-24T05:36:44Z",
+      "sentiment": "negative",
+      "score": -0.44
     }
   ],
-  "fetched_at": "2026-12-24T18:01:18.974466"
+  "fetched_at": "2026-12-25T18:01:15.400582"
 }

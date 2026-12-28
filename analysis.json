@@ -1,136 +1,128 @@
 {
   "overall_tone": "neutral",
   "counts": {
-    "positive": 1,
+    "positive": 4,
     "negative": 4,
-    "neutral": 10
+    "neutral": 6
   },
   "summary_lines": [
-    "1 of 15 headlines lean positive today.",
-    "4 of 15 headlines lean negative today.",
-    "10 of 15 headlines are neutral/mixed today."
+    "4 of 14 headlines lean positive today.",
+    "4 of 14 headlines lean negative today.",
+    "6 of 14 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Sidekiq-shaped background jobs in Crystal, now with sagas: JoobQ 0.9",
-      "source": "Rubyflow.com",
-      "url": "https://rubyflow.com/p/4ljka3-sidekiq-shaped-background-jobs-in-crystal-now-with-sagas-joobq-09",
-      "publishedAt": "2026-12-26T16:52:39Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "RK, his Nvidia shares and the tax bill he nearly missed",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
-      "publishedAt": "2026-12-26T16:32:25Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "federal-closings added to PyPI",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/federal-closings/",
-      "publishedAt": "2026-12-26T15:32:19Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "You Can't Outrun The Money Printer By Working Harder",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/personal-finance/you-cant-outrun-money-printer-working-harder",
-      "publishedAt": "2026-12-26T15:00:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Bitcoin 200-Week Moving Average Gap Draws Strive CEO\u2019s Historic Buy Call",
-      "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-200-week-moving-average-strive-buy-call/",
-      "publishedAt": "2026-12-26T14:44:21Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/d26e7b6f2606cc9b",
-      "publishedAt": "2026-12-26T12:32:39Z",
+      "title": "Prices are set to skyrocket in 2027 \u2014 and companies expect you to just suck it up",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/",
+      "publishedAt": "2026-12-27T20:32:26Z",
       "sentiment": "negative",
-      "score": -0.477
+      "score": -0.44
     },
     {
-      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244",
-      "publishedAt": "2026-12-26T12:22:01Z",
-      "sentiment": "negative",
-      "score": -0.477
+      "title": "SlopSans Is an OpenType Font That Catches AI Clich\u00e9s as You Type With Zero Plugins",
+      "source": "Lockergnome.com",
+      "url": "https://lockergnome.com/slopsans-opentype-font-underlines-ai-cliches-as-you-type/",
+      "publishedAt": "2026-12-27T18:50:09Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "Show HN: Fizland \u2013 Free zero-auth MCP (39 tools) for SEC 13F and Congress trades",
-      "source": "Fizland.com",
-      "url": "https://fizland.com/docs/ai",
-      "publishedAt": "2026-12-26T11:27:18Z",
+      "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
+      "publishedAt": "2026-12-27T16:26:23Z",
       "sentiment": "positive",
-      "score": 0.511
+      "score": 0.402
     },
     {
-      "title": "Strategy\u2019s BTC Yield Drops 8.7% as $1.7B Flows Into STRC Stock Buybacks",
-      "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/strategy-btc-yield-drops-strc-preferred-stock-buybacks/",
-      "publishedAt": "2026-12-26T10:46:59Z",
+      "title": "Former Georgia Bulldogs DB entering transfer portal for third time",
+      "source": "USA Today",
+      "url": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/27/georgia-aj-harris-indiana-transfer-portal-third-time/93382120007/",
+      "publishedAt": "2026-12-27T16:07:38Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "My Patriot Supply reviews",
-      "source": "Themattwalshblog.com",
-      "url": "https://themattwalshblog.com/my-patriot-supply-reviews/",
-      "publishedAt": "2026-12-26T08:42:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "title": "The Load-Bearing Gamble \u2013 Inside Glasgow\u2019s Balance Sheet Collision and the January Accounting Trap",
+      "source": "Celticshorts.com",
+      "url": "https://celticshorts.com/2026/12/the-load-bearing-gamble-inside-glasgows-balance-sheet-collision-and-the-january-accounting-trap/",
+      "publishedAt": "2026-12-27T15:15:00Z",
+      "sentiment": "negative",
+      "score": -0.586
     },
     {
-      "title": "Democrats plan to fix the American judiciary, but Trump has ensured change will take years",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/us/2026/12/26/democrats-plan-to-fix-the-american-judiciary-but-trump-has-ensured-change-will-take-years/",
-      "publishedAt": "2026-12-26T06:19:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336",
+      "publishedAt": "2026-12-27T14:17:55Z",
+      "sentiment": "positive",
+      "score": 0.402
     },
     {
-      "title": "America\u2019s Socialist Revival\u2014The Fetid Spawn of a Rogue Central Bank",
-      "source": "Lewrockwell.com",
-      "url": "https://www.lewrockwell.com/2026/12/david-stockman/americas-socialist-revival-the-fetid-spawn-of-a-rogue-central-bank/",
-      "publishedAt": "2026-12-26T04:01:00Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "title": "Gold ETFs attract record \u20b958,476 crore in 2026: How retail investors can buy, sell and choose a gold ETF in India?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-etfs-attract-record-58-476-crore-in-2026-how-retail-investors-can-buy-sell-and-choose-a-gold-etf-in-india-11798370673417.html",
+      "publishedAt": "2026-12-27T11:40:18Z",
+      "sentiment": "positive",
+      "score": 0.361
     },
     {
-      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
-      "publishedAt": "2026-12-26T02:59:32Z",
+      "title": "Federal Reserve takes its fight against inflation into 2027",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
+      "publishedAt": "2026-12-27T10:39:53Z",
       "sentiment": "negative",
       "score": -0.382
     },
     {
-      "title": "Home buyers feel pain of property price slump from 2021 market peak",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/nz/auckland/home-buyers-feel-pain-of-property-price-slump-from-2021-market-peak/premium/GCWESIKDYBBXBLLOZJDD6PKU4A/",
-      "publishedAt": "2026-12-25T19:00:00Z",
-      "sentiment": "negative",
-      "score": -0.511
-    },
-    {
-      "title": "The Case for $10,000 Gold",
-      "source": "Dailyreckoning.com",
-      "url": "https://dailyreckoning.com/post/the-case-for-10-000-gold-12-25-2026",
-      "publishedAt": "2026-12-25T18:00:00Z",
+      "title": "Seiko Astron 3X Series GPS Watch - SSJ025J $2,200 Delivered @ Watson's Jewellers (RRP $3,750)",
+      "source": "Ozbargain.com.au",
+      "url": "https://www.ozbargain.com.au/node/990758",
+      "publishedAt": "2026-12-27T05:27:51Z",
       "sentiment": "neutral",
       "score": 0.0
+    },
+    {
+      "title": "DDC Stock Tender Offers $1.20, an 84% Premium, Without Selling Bitcoin",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/bitcoin-news/ddc-stock-tender-offer-bitcoin-holdings/",
+      "publishedAt": "2026-12-27T04:44:01Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/personal-finance/rent-crash-30-texas-apartment-building-trumps-deportations-delivers-housing",
+      "publishedAt": "2026-12-27T03:50:00Z",
+      "sentiment": "negative",
+      "score": -0.765
+    },
+    {
+      "title": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms",
+      "publishedAt": "2026-12-27T02:12:09Z",
+      "sentiment": "positive",
+      "score": 0.402
+    },
+    {
+      "title": "Unreliable power costing Nigeria billions \u2013 Emmanuel",
+      "source": "The Punch",
+      "url": "https://punchng.com/unreliable-power-costing-nigeria-billions-emmanuel/",
+      "publishedAt": "2026-12-26T23:35:52Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "WSJ Admits: Trump's Migration Policies Cut Rents for Younger Americans",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/economy/2026/12/26/wsj-admits-trumps-migration-policies-cut-rents-younger-americans/",
+      "publishedAt": "2026-12-26T21:13:02Z",
+      "sentiment": "neutral",
+      "score": 0.026
     }
   ],
-  "fetched_at": "2026-12-27T17:36:13.150068"
+  "fetched_at": "2026-12-28T21:46:42.140404"
 }

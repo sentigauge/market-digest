@@ -1,128 +1,136 @@
 {
-  "overall_tone": "neutral",
+  "overall_tone": "negative",
   "counts": {
-    "positive": 4,
-    "negative": 4,
-    "neutral": 6
+    "positive": 3,
+    "negative": 8,
+    "neutral": 4
   },
   "summary_lines": [
-    "4 of 14 headlines lean positive today.",
-    "4 of 14 headlines lean negative today.",
-    "6 of 14 headlines are neutral/mixed today."
+    "3 of 15 headlines lean positive today.",
+    "8 of 15 headlines lean negative today.",
+    "4 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Prices are set to skyrocket in 2027 \u2014 and companies expect you to just suck it up",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/",
-      "publishedAt": "2026-12-27T20:32:26Z",
+      "title": "Cuba Strike Reports and China Chip Curbs Weigh on Bitcoin Below $50K",
+      "source": "Bitcoinfoundation.org",
+      "url": "https://bitcoinfoundation.org/news/bitcoin/cuba-strike-reports-and-china-chip-curbs-weigh-on-bitcoin-below-50k/",
+      "publishedAt": "2026-12-28T18:52:05Z",
       "sentiment": "negative",
-      "score": -0.44
+      "score": -0.128
     },
     {
-      "title": "SlopSans Is an OpenType Font That Catches AI Clich\u00e9s as You Type With Zero Plugins",
-      "source": "Lockergnome.com",
-      "url": "https://lockergnome.com/slopsans-opentype-font-underlines-ai-cliches-as-you-type/",
-      "publishedAt": "2026-12-27T18:50:09Z",
+      "title": "Sam\u2019s Club Deals | Tech, Toys, Stock-Up Items & More \u2013 Ends Tomorrow",
+      "source": "Southernsavers.com",
+      "url": "https://www.southernsavers.com/sams-club-deals-tech-toys-stock-up-items-more-ends-tomorrow/",
+      "publishedAt": "2026-12-28T18:25:17Z",
       "sentiment": "neutral",
       "score": 0.0
     },
     {
-      "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
-      "publishedAt": "2026-12-27T16:26:23Z",
-      "sentiment": "positive",
-      "score": 0.402
+      "title": "Why Goldman isn\u2019t sweating one of the stock market\u2019s biggest hurdles heading into 2027",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12",
+      "publishedAt": "2026-12-28T17:53:28Z",
+      "sentiment": "neutral",
+      "score": 0.0
     },
     {
-      "title": "Former Georgia Bulldogs DB entering transfer portal for third time",
+      "title": "Costco, Aldi and Sam's Club Closed for New Year's Day 2027: Full List of Stores Open and Shut on Jan. 1",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/costco-aldi-sams-club-closed-new-years-day-2027-1882152",
+      "publishedAt": "2026-12-28T17:22:05Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Tata's unique identity is at stake in its growing governance crisis",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/opinion/columns/tata-s-unique-identity-is-at-stake-in-its-growing-governance-crisis-126122801342_1.html",
+      "publishedAt": "2026-12-28T17:01:36Z",
+      "sentiment": "negative",
+      "score": -0.527
+    },
+    {
+      "title": "Bitcoin Price Today Drops Near $48,000 After US Strike on Cuba as $1.66 Billion Mt. Gox Move Raises Questions",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/bitcoin-falls-after-us-strike-cuba-1882135",
+      "publishedAt": "2026-12-28T16:41:09Z",
+      "sentiment": "negative",
+      "score": -0.128
+    },
+    {
+      "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "publishedAt": "2026-12-28T16:22:15Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Titans stock report: Whose is up, down after Week 16 loss to Raiders",
       "source": "USA Today",
-      "url": "https://ugawire.usatoday.com/story/sports/college/bulldogs/football/2026/12/27/georgia-aj-harris-indiana-transfer-portal-third-time/93382120007/",
-      "publishedAt": "2026-12-27T16:07:38Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "The Load-Bearing Gamble \u2013 Inside Glasgow\u2019s Balance Sheet Collision and the January Accounting Trap",
-      "source": "Celticshorts.com",
-      "url": "https://celticshorts.com/2026/12/the-load-bearing-gamble-inside-glasgows-balance-sheet-collision-and-the-january-accounting-trap/",
-      "publishedAt": "2026-12-27T15:15:00Z",
+      "url": "https://titanswire.usatoday.com/story/sports/nfl/titans/2026/12/28/tennessee-titans-las-vegas-raiders-week-16-stock-report/93395846007/",
+      "publishedAt": "2026-12-28T16:15:19Z",
       "sentiment": "negative",
-      "score": -0.586
+      "score": -0.318
     },
     {
-      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336",
-      "publishedAt": "2026-12-27T14:17:55Z",
-      "sentiment": "positive",
-      "score": 0.402
-    },
-    {
-      "title": "Gold ETFs attract record \u20b958,476 crore in 2026: How retail investors can buy, sell and choose a gold ETF in India?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-etfs-attract-record-58-476-crore-in-2026-how-retail-investors-can-buy-sell-and-choose-a-gold-etf-in-india-11798370673417.html",
-      "publishedAt": "2026-12-27T11:40:18Z",
-      "sentiment": "positive",
-      "score": 0.361
-    },
-    {
-      "title": "Federal Reserve takes its fight against inflation into 2027",
-      "source": "Hurriyet Daily News",
-      "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
-      "publishedAt": "2026-12-27T10:39:53Z",
-      "sentiment": "negative",
-      "score": -0.382
-    },
-    {
-      "title": "Seiko Astron 3X Series GPS Watch - SSJ025J $2,200 Delivered @ Watson's Jewellers (RRP $3,750)",
-      "source": "Ozbargain.com.au",
-      "url": "https://www.ozbargain.com.au/node/990758",
-      "publishedAt": "2026-12-27T05:27:51Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "DDC Stock Tender Offers $1.20, an 84% Premium, Without Selling Bitcoin",
-      "source": "Dcforecasts.com",
-      "url": "https://www.dcforecasts.com/bitcoin-news/ddc-stock-tender-offer-bitcoin-holdings/",
-      "publishedAt": "2026-12-27T04:44:01Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/personal-finance/rent-crash-30-texas-apartment-building-trumps-deportations-delivers-housing",
-      "publishedAt": "2026-12-27T03:50:00Z",
-      "sentiment": "negative",
-      "score": -0.765
-    },
-    {
-      "title": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms",
-      "publishedAt": "2026-12-27T02:12:09Z",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+      "publishedAt": "2026-12-28T16:01:10Z",
+      "sentiment": "negative",
+      "score": -0.557
+    },
+    {
+      "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/9a76c969192c87c8",
+      "publishedAt": "2026-12-28T15:45:28Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "RBI eyes continuous cyber risk supervision; govt reviews preparedness",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/rbi-eyes-continuous-cyber-risk-supervision-govt-reviews-preparedness-126122801203_1.html",
+      "publishedAt": "2026-12-28T15:27:09Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "2026 Awards: Best Resorts at Walt Disney World",
+      "source": "Touringplans.com",
+      "url": "https://touringplans.com/blog/2026-awards-best-resorts-at-walt-disney-world/",
+      "publishedAt": "2026-12-28T15:00:00Z",
       "sentiment": "positive",
-      "score": 0.402
+      "score": 0.802
     },
     {
-      "title": "Unreliable power costing Nigeria billions \u2013 Emmanuel",
-      "source": "The Punch",
-      "url": "https://punchng.com/unreliable-power-costing-nigeria-billions-emmanuel/",
-      "publishedAt": "2026-12-26T23:35:52Z",
-      "sentiment": "neutral",
-      "score": 0.0
+      "title": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+      "publishedAt": "2026-12-28T14:55:15Z",
+      "sentiment": "positive",
+      "score": 0.178
     },
     {
-      "title": "WSJ Admits: Trump's Migration Policies Cut Rents for Younger Americans",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/economy/2026/12/26/wsj-admits-trumps-migration-policies-cut-rents-younger-americans/",
-      "publishedAt": "2026-12-26T21:13:02Z",
-      "sentiment": "neutral",
-      "score": 0.026
+      "title": "Unexpected force to topple Trump next year in 'scary and traumatic' fashion: analyst",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/trump-2678871763/",
+      "publishedAt": "2026-12-28T14:54:21Z",
+      "sentiment": "negative",
+      "score": -0.784
+    },
+    {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+      "publishedAt": "2026-12-28T14:17:03Z",
+      "sentiment": "positive",
+      "score": 0.296
     }
   ],
-  "fetched_at": "2026-12-28T21:46:42.140404"
+  "fetched_at": "2026-12-29T19:20:16.354749"
 }

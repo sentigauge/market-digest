@@ -1,136 +1,136 @@
 {
-  "overall_tone": "negative",
+  "overall_tone": "positive",
   "counts": {
-    "positive": 3,
-    "negative": 8,
-    "neutral": 4
+    "positive": 6,
+    "negative": 4,
+    "neutral": 5
   },
   "summary_lines": [
-    "3 of 15 headlines lean positive today.",
-    "8 of 15 headlines lean negative today.",
-    "4 of 15 headlines are neutral/mixed today."
+    "6 of 15 headlines lean positive today.",
+    "4 of 15 headlines lean negative today.",
+    "5 of 15 headlines are neutral/mixed today."
   ],
   "headlines": [
     {
-      "title": "Cuba Strike Reports and China Chip Curbs Weigh on Bitcoin Below $50K",
-      "source": "Bitcoinfoundation.org",
-      "url": "https://bitcoinfoundation.org/news/bitcoin/cuba-strike-reports-and-china-chip-curbs-weigh-on-bitcoin-below-50k/",
-      "publishedAt": "2026-12-28T18:52:05Z",
-      "sentiment": "negative",
-      "score": -0.128
-    },
-    {
-      "title": "Sam\u2019s Club Deals | Tech, Toys, Stock-Up Items & More \u2013 Ends Tomorrow",
-      "source": "Southernsavers.com",
-      "url": "https://www.southernsavers.com/sams-club-deals-tech-toys-stock-up-items-more-ends-tomorrow/",
-      "publishedAt": "2026-12-28T18:25:17Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Why Goldman isn\u2019t sweating one of the stock market\u2019s biggest hurdles heading into 2027",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12",
-      "publishedAt": "2026-12-28T17:53:28Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Costco, Aldi and Sam's Club Closed for New Year's Day 2027: Full List of Stores Open and Shut on Jan. 1",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/costco-aldi-sams-club-closed-new-years-day-2027-1882152",
-      "publishedAt": "2026-12-28T17:22:05Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Tata's unique identity is at stake in its growing governance crisis",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/opinion/columns/tata-s-unique-identity-is-at-stake-in-its-growing-governance-crisis-126122801342_1.html",
-      "publishedAt": "2026-12-28T17:01:36Z",
-      "sentiment": "negative",
-      "score": -0.527
-    },
-    {
-      "title": "Bitcoin Price Today Drops Near $48,000 After US Strike on Cuba as $1.66 Billion Mt. Gox Move Raises Questions",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/bitcoin-falls-after-us-strike-cuba-1882135",
-      "publishedAt": "2026-12-28T16:41:09Z",
-      "sentiment": "negative",
-      "score": -0.128
-    },
-    {
-      "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-      "publishedAt": "2026-12-28T16:22:15Z",
-      "sentiment": "neutral",
-      "score": 0.0
-    },
-    {
-      "title": "Titans stock report: Whose is up, down after Week 16 loss to Raiders",
-      "source": "USA Today",
-      "url": "https://titanswire.usatoday.com/story/sports/nfl/titans/2026/12/28/tennessee-titans-las-vegas-raiders-week-16-stock-report/93395846007/",
-      "publishedAt": "2026-12-28T16:15:19Z",
-      "sentiment": "negative",
-      "score": -0.318
-    },
-    {
-      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-      "publishedAt": "2026-12-28T16:01:10Z",
-      "sentiment": "negative",
-      "score": -0.557
-    },
-    {
-      "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/9a76c969192c87c8",
-      "publishedAt": "2026-12-28T15:45:28Z",
-      "sentiment": "negative",
-      "score": -0.273
-    },
-    {
-      "title": "RBI eyes continuous cyber risk supervision; govt reviews preparedness",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/news/rbi-eyes-continuous-cyber-risk-supervision-govt-reviews-preparedness-126122801203_1.html",
-      "publishedAt": "2026-12-28T15:27:09Z",
-      "sentiment": "negative",
-      "score": -0.273
-    },
-    {
-      "title": "2026 Awards: Best Resorts at Walt Disney World",
-      "source": "Touringplans.com",
-      "url": "https://touringplans.com/blog/2026-awards-best-resorts-at-walt-disney-world/",
-      "publishedAt": "2026-12-28T15:00:00Z",
-      "sentiment": "positive",
-      "score": 0.802
-    },
-    {
-      "title": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran\u2019s term and IPO hang in the balance",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
-      "publishedAt": "2026-12-28T14:55:15Z",
-      "sentiment": "positive",
-      "score": 0.178
-    },
-    {
-      "title": "Unexpected force to topple Trump next year in 'scary and traumatic' fashion: analyst",
-      "source": "Raw Story",
-      "url": "https://www.rawstory.com/trump-2678871763/",
-      "publishedAt": "2026-12-28T14:54:21Z",
-      "sentiment": "negative",
-      "score": -0.784
-    },
-    {
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-      "publishedAt": "2026-12-28T14:17:03Z",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+      "publishedAt": "2026-12-29T22:12:43Z",
       "sentiment": "positive",
-      "score": 0.296
+      "score": 0.421
+    },
+    {
+      "title": "Galpin\u2019s 1,058-HP GTR1 Supercar Beat Ford to Its Own GT Sequel \u2013 and It\u2019s For Sale",
+      "source": "Hiconsumption.com",
+      "url": "https://hiconsumption.com/motors/galpin-gtr1-auction-block/",
+      "publishedAt": "2026-12-29T19:52:07Z",
+      "sentiment": "positive",
+      "score": 0.428
+    },
+    {
+      "title": "Fantasy Basketball: Ringing in 2027 with notes on all 30 NBA teams",
+      "source": "Yahoo Entertainment",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-ringing-in-2027-with-notes-on-all-30-nba-teams-180757413.html",
+      "publishedAt": "2026-12-29T18:07:57Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Learn from my mistakes",
+      "source": "Dailyreckoning.com",
+      "url": "https://dailyreckoning.com/post/learn-from-my-mistakes",
+      "publishedAt": "2026-12-29T18:00:00Z",
+      "sentiment": "negative",
+      "score": -0.361
+    },
+    {
+      "title": "Saylor's CEO Swears It's Not A \"Doom Scenario,\" Here's The Bill Everyone's Watching",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/saylors-ceo-swears-its-not-doom-scenario-heres-bill-everyones-watching",
+      "publishedAt": "2026-12-29T17:40:00Z",
+      "sentiment": "positive",
+      "score": 0.352
+    },
+    {
+      "title": "Midseason transfer portal check-in: Top 10 revisited; the hits, big-money misses and best classes, so far",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/",
+      "publishedAt": "2026-12-29T16:49:09Z",
+      "sentiment": "positive",
+      "score": 0.625
+    },
+    {
+      "title": "Alamo Bowl opt outs: Who's in, who's out for Oregon vs Houston",
+      "source": "USA Today",
+      "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/29/oregon-opt-outs-houston-opt-outs-alamo-bowl-college-football/93409263007/",
+      "publishedAt": "2026-12-29T16:17:30Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "The Fed could become the biggest risk to the stock market in 2027",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/345e09e9346fee2e",
+      "publishedAt": "2026-12-29T15:54:31Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "Have you taken a gold loan? A 29% fall in gold prices could trigger margin calls and put your jewellery at risk",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/have-you-taken-a-gold-loan-a-29-fall-in-gold-prices-could-trigger-margin-calls-and-put-your-jewellery-at-risk-11798557788216.html",
+      "publishedAt": "2026-12-29T15:37:30Z",
+      "sentiment": "negative",
+      "score": -0.273
+    },
+    {
+      "title": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/investing-in-2027-5-investment-options-indian-investors-should-watch-from-mutual-funds-to-gold-etfs-list-11798555566840.html",
+      "publishedAt": "2026-12-29T15:37:10Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "Ina Garten swears by this $24 olive oil \u2014 and it's finally back on Amazon",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/deals/olio-santo-lucini-olive-oil-amazon",
+      "publishedAt": "2026-12-29T15:26:49Z",
+      "sentiment": "positive",
+      "score": 0.226
+    },
+    {
+      "title": "NFL draft order: Texans fall outside of top 10 after Eagles TNF win",
+      "source": "USA Today",
+      "url": "https://texanswire.usatoday.com/story/sports/nfl/texans/2026/12/29/nfl-draft-order-houston-texans-fall-top-10-draft-picks-after-philadelphia-eagles-tnf-win/93408602007/",
+      "publishedAt": "2026-12-29T14:55:47Z",
+      "sentiment": "positive",
+      "score": 0.681
+    },
+    {
+      "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
+      "publishedAt": "2026-12-29T13:09:14Z",
+      "sentiment": "negative",
+      "score": -0.226
+    },
+    {
+      "title": "ISS Finalizes Modest 2027 Benchmark Voting Policy Updates; Glass Lewis Retains 2026 Guidelines",
+      "source": "Harvard School of Engineering and Applied Sciences",
+      "url": "https://corpgov.law.harvard.edu/2026/12/29/iss-finalizes-modest-2027-benchmark-voting-policy-updates-glass-lewis-retains-2026-guidelines/",
+      "publishedAt": "2026-12-29T12:30:05Z",
+      "sentiment": "neutral",
+      "score": 0.0
+    },
+    {
+      "title": "NFL New Year\u2019s resolutions for all 32 teams: Jerry Jones lands blunt advice",
+      "source": "The Big Lead",
+      "url": "https://www.thebiglead.com/nfl-new-years-resolutions-32-teams-jerry-jones-blunt-advice/",
+      "publishedAt": "2026-12-29T11:25:08Z",
+      "sentiment": "neutral",
+      "score": 0.0
     }
   ],
-  "fetched_at": "2026-12-29T19:20:16.354749"
+  "fetched_at": "2026-12-30T23:31:35.045850"
 }
